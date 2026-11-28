@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-11-28T11:31:51.183Z",
+ "atualizado": "2026-11-28T19:48:19.007Z",
  "clima": {
   "temp": 24,
-  "max": 29,
-  "min": 21,
+  "max": 25,
+  "min": 20,
   "cond": "chuva",
   "texto": "Chuva"
  },
  "noticias": [
+  "Tecnologia: Ataque hacker tira do ar serviços de previdência e benefícios do governo britânico",
+  "Mundo: Javier Milei diz não ter interesse em ser convidado para a cerimônia de posse de Lula",
+  "Tecnologia: Usuários relatam falha em sistemas da Caixa; banco disse que identificou instabilidades e resolveu problema",
+  "Mundo: Leopardo obeso popular na China é liberado da dieta por causa de sua idade",
   "Tecnologia: Nas escolas, 1 em cada 8 meninos admite ter criado nudes com IA; alunas e professoras são as vítimas",
-  "Mundo: Parque infantil escondia bunker subterrâneo com mais de 2 mil pés de maconha na Espanha",
+  "Mundo: Terremoto de magnitude 5 atinge Los Angeles, nos Estados Unidos",
   "Tecnologia: Data centers gigantes invadem bairros residenciais no Japão e provocam revolta de moradores",
-  "Mundo: Protestos por moradia, desastres ferroviários e crise migratória: as crises na Espanha que podem impactar a eleição",
+  "Mundo: Sanções e bloqueio dos EUA fazem moeda iraniana cair para 3 milhões por dólar e atingir mínima histórica",
   "Tecnologia: OpenAI processa Apple e acusa empresa de roubar segredos comerciais e bloquear fornecedores",
-  "Mundo: A geração Z acordou? Por que os jovens estão deixando as telas para protestar nas ruas",
-  "Tecnologia: Golpes no WhatsApp: veja como proteger sua conta e evitar que usem seu número; VÍDEO",
-  "Mundo: Explosão em escola no Afeganistão deixa 7 estudantes mortos e 99 feridos",
-  "Tecnologia: É #FAKE vídeo de balões de Dora Aventureira e agentes do ICE em desfile de Ação de Graças de Nova York; cena foi criada com IA",
-  "Mundo: Rússia afirma ter derrubado mais de 1,2 mil drones ucranianos em ataque"
+  "Mundo: Erika Cheung, a jovem que cresceu na pobreza e expôs a fraude milionária de Elizabeth Holmes na Theranos"
  ],
  "jogos": {
   "proximo": {

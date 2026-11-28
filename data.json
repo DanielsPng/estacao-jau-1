@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-11-28T02:54:24.690Z",
+ "atualizado": "2026-11-28T11:31:51.183Z",
  "clima": {
-  "temp": 27,
+  "temp": 24,
   "max": 29,
-  "min": 18,
-  "cond": "sol",
-  "texto": "Poucas nuvens"
+  "min": 21,
+  "cond": "chuva",
+  "texto": "Chuva"
  },
  "noticias": [
+  "Tecnologia: Nas escolas, 1 em cada 8 meninos admite ter criado nudes com IA; alunas e professoras são as vítimas",
+  "Mundo: Parque infantil escondia bunker subterrâneo com mais de 2 mil pés de maconha na Espanha",
+  "Tecnologia: Data centers gigantes invadem bairros residenciais no Japão e provocam revolta de moradores",
+  "Mundo: Protestos por moradia, desastres ferroviários e crise migratória: as crises na Espanha que podem impactar a eleição",
   "Tecnologia: OpenAI processa Apple e acusa empresa de roubar segredos comerciais e bloquear fornecedores",
-  "Mundo: Aviões comerciais batem enquanto se preparavam para decolar no aeroporto de Washington, nos EUA",
+  "Mundo: A geração Z acordou? Por que os jovens estão deixando as telas para protestar nas ruas",
   "Tecnologia: Golpes no WhatsApp: veja como proteger sua conta e evitar que usem seu número; VÍDEO",
-  "Mundo: Ministério Público do Canadá pede 25 anos de prisão para homem suspeito de colaborar com 93 suicídios",
+  "Mundo: Explosão em escola no Afeganistão deixa 7 estudantes mortos e 99 feridos",
   "Tecnologia: É #FAKE vídeo de balões de Dora Aventureira e agentes do ICE em desfile de Ação de Graças de Nova York; cena foi criada com IA",
-  "Mundo: Mulheres afegãs perdem o direito de ter nomes e passam a ser identificadas como 'vovó', 'cabra' ou 'vaca', diz jornal",
-  "Tecnologia: Hackers invadem plataforma de dados da Força Aérea dos EUA, diz agência",
-  "Mundo: Líder da seita do jejum é considerado culpado pela morte de 123 pessoas no Quênia",
-  "Tecnologia: Reino Unido tira serviços do ar após 'incidente cibernético' em órgão que paga aposentadorias",
-  "Mundo: 'Passando fome e frio': irmã relata rotina de camisa 10 da Seleção Brasileira em prisão na Rússia"
+  "Mundo: Rússia afirma ter derrubado mais de 1,2 mil drones ucranianos em ataque"
  ],
  "jogos": {
   "proximo": {

@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-11-28T19:48:19.007Z",
+ "atualizado": "2026-11-29T01:07:19.371Z",
  "clima": {
-  "temp": 24,
+  "temp": 21,
   "max": 25,
   "min": 20,
   "cond": "chuva",
@@ -9,15 +9,15 @@
  },
  "noticias": [
   "Tecnologia: Ataque hacker tira do ar serviços de previdência e benefícios do governo britânico",
-  "Mundo: Javier Milei diz não ter interesse em ser convidado para a cerimônia de posse de Lula",
-  "Tecnologia: Usuários relatam falha em sistemas da Caixa; banco disse que identificou instabilidades e resolveu problema",
-  "Mundo: Leopardo obeso popular na China é liberado da dieta por causa de sua idade",
+  "Mundo: Irã usou Starlink em ataques contra forças dos EUA e deixou Musk furioso, diz jornal",
+  "Tecnologia: Usuários relatam falha em sistemas da Caixa",
+  "Mundo: O jihadismo global falhou ou está apenas mudando de forma?",
   "Tecnologia: Nas escolas, 1 em cada 8 meninos admite ter criado nudes com IA; alunas e professoras são as vítimas",
-  "Mundo: Terremoto de magnitude 5 atinge Los Angeles, nos Estados Unidos",
+  "Mundo: Copiloto de helicóptero que transportou papa Leão XIV morre em acidente aéreo no Peru",
   "Tecnologia: Data centers gigantes invadem bairros residenciais no Japão e provocam revolta de moradores",
-  "Mundo: Sanções e bloqueio dos EUA fazem moeda iraniana cair para 3 milhões por dólar e atingir mínima histórica",
+  "Mundo: O que está em jogo para brasileiros na eleição da Espanha",
   "Tecnologia: OpenAI processa Apple e acusa empresa de roubar segredos comerciais e bloquear fornecedores",
-  "Mundo: Erika Cheung, a jovem que cresceu na pobreza e expôs a fraude milionária de Elizabeth Holmes na Theranos"
+  "Mundo: Javier Milei diz não ter interesse em ser convidado para a cerimônia de posse de Lula"
  ],
  "jogos": {
   "proximo": {

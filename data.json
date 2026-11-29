@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-11-29T09:15:41.837Z",
+ "atualizado": "2026-11-29T18:08:12.649Z",
  "clima": {
-  "temp": 20,
+  "temp": 26,
   "max": 29,
   "min": 20,
-  "cond": "sol",
-  "texto": "Poucas nuvens"
+  "cond": "chuva",
+  "texto": "Chuva"
  },
  "noticias": [
   "Tecnologia: Minha semana usando o Muse, a grande aposta da Meta na corrida de IA: 'Útil, mas atrapalhado'",
-  "Mundo: Espanha: direita ganha força entre jovens nas eleições legislativas antecipadas",
+  "Mundo: As mensagens desesperadas de mulheres no corredor da morte no Irã: 'Enquanto eu estiver viva, tenho esperança'",
   "Tecnologia: Ataque hacker tira do ar serviços de previdência e benefícios do governo britânico",
-  "Mundo: 'Guerra híbrida': sabotagem russa na Europa aumentou 16% e se tornou mais complexa, diz instituto",
+  "Mundo: 'Últimos na fila' da moradia: os brasileiros afetados pela crise habitacional que levou às eleições antecipadas na Espanha",
   "Tecnologia: Usuários relatam falha em sistemas da Caixa",
-  "Mundo: Taiwan abre caminho para retomada da energia nuclear após referendo",
+  "Mundo: Primeiro-ministro pede votação 'em massa' para conter o avanço da direita na Espanha",
   "Tecnologia: Nas escolas, 1 em cada 8 meninos admite ter criado nudes com IA; alunas e professoras são as vítimas",
-  "Mundo: Espanha vai às urnas com eleições acirradas, protestos e 'inspiração' no Brasil",
+  "Mundo: Espanha: direita ganha força entre jovens nas eleições legislativas antecipadas",
   "Tecnologia: Data centers gigantes invadem bairros residenciais no Japão e provocam revolta de moradores",
-  "Mundo: Espanha: temor com imigração pode levar extrema direita ao governo pela 1ª vez desde a ditadura de Franco"
+  "Mundo: 'Guerra híbrida': sabotagem russa na Europa aumentou 16% e se tornou mais complexa, diz instituto"
  ],
  "jogos": {
   "proximo": {

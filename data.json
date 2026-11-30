@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T09:39:55.001Z",
+ "atualizado": "2026-11-30T23:14:29.661Z",
  "clima": {
   "temp": 21,
   "max": 31,
@@ -8,16 +8,16 @@
   "texto": "Nublado"
  },
  "noticias": [
-  "Tecnologia: Minha semana usando o Muse, a grande aposta da Meta na corrida de IA: 'Útil, mas atrapalhado'",
-  "Mundo: Ex-presidente filipino Rodrigo Duterte se declara inocente de crimes contra a humanidade em julgamento no TPI",
-  "Tecnologia: Ataque hacker tira do ar serviços de previdência e benefícios do governo britânico",
-  "Mundo: Trump celebra vitória da direita na Espanha e volta a criticar Sanchez: 'Desastre de liderança'",
-  "Tecnologia: Usuários relatam falha em sistemas da Caixa",
-  "Mundo: Sánchez reúne cúpula do Partido Socialista após derrota nas eleições da Espanha",
-  "Tecnologia: Nas escolas, 1 em cada 8 meninos admite ter criado nudes com IA; alunas e professoras são as vítimas",
-  "Mundo: Surto de ebola deixa mais de 6 mil mortos na República Democrática do Congo",
-  "Tecnologia: Data centers gigantes invadem bairros residenciais no Japão e provocam revolta de moradores",
-  "Mundo: EUA dizem ter destruído drone do Irã que tentava instalar minas no Estreito de Ormuz"
+  "Tecnologia: Agência de cibersegurança alemã investiga se criptografia usada por bancos foi comprometida",
+  "Mundo: Juiz dos EUA suspende execução por fuzilamento de militar condenado por massacre",
+  "Tecnologia: Anthropic cria regra para impedir que sua IA se desenvolva muito rápido",
+  "Mundo: Kim Jong-un embarca para China com trem blindado em rara viagem internacional; veja como é",
+  "Tecnologia: China vai controlar exportação de robôs com pernas e articulações",
+  "Mundo: Moradores de Los Angeles se preparam para evacuação antes de tempestade intensa",
+  "Tecnologia: Apple retoma linha vermelha no Brasil; iPhone fica de fora da coleção RED",
+  "Mundo: VÍDEO: Agente do ICE arrasta homem para fora de mercado nos EUA e usa spray de pimenta",
+  "Tecnologia: Caixa tem instabilidade no aplicativo e gera reclamações nas redes sociais",
+  "Mundo: Árvore de Natal holográfica de Melania Trump falha durante inauguração na Casa Branca; veja VÍDEO"
  ],
  "jogos": {
   "proximo": {

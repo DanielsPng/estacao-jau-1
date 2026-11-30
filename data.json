@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-11-30T00:39:00.821Z",
+ "atualizado": "2026-11-30T09:39:55.001Z",
  "clima": {
-  "temp": 22,
-  "max": 29,
+  "temp": 21,
+  "max": 31,
   "min": 20,
   "cond": "nuvens",
   "texto": "Nublado"
  },
  "noticias": [
   "Tecnologia: Minha semana usando o Muse, a grande aposta da Meta na corrida de IA: 'Útil, mas atrapalhado'",
-  "Mundo: Quem é Alberto Núñez Feijóo, líder de centro-direita que pode assumir o governo da Espanha",
+  "Mundo: Ex-presidente filipino Rodrigo Duterte se declara inocente de crimes contra a humanidade em julgamento no TPI",
   "Tecnologia: Ataque hacker tira do ar serviços de previdência e benefícios do governo britânico",
-  "Mundo: PP vence na Espanha, e aliança com o Vox pode levar a extrema direita ao governo pela primeira vez desde Franco",
+  "Mundo: Trump celebra vitória da direita na Espanha e volta a criticar Sanchez: 'Desastre de liderança'",
   "Tecnologia: Usuários relatam falha em sistemas da Caixa",
-  "Mundo: Como a imprensa sensacionalista do século 19 transformou em mito Jack, o Estripador",
+  "Mundo: Sánchez reúne cúpula do Partido Socialista após derrota nas eleições da Espanha",
   "Tecnologia: Nas escolas, 1 em cada 8 meninos admite ter criado nudes com IA; alunas e professoras são as vítimas",
-  "Mundo: Partidos de direita derrotam Pedro Sánchez e conseguem maioria nas eleições da Espanha",
+  "Mundo: Surto de ebola deixa mais de 6 mil mortos na República Democrática do Congo",
   "Tecnologia: Data centers gigantes invadem bairros residenciais no Japão e provocam revolta de moradores",
-  "Mundo: Eleição na Espanha tem comparecimento recorde: quem se beneficia?"
+  "Mundo: EUA dizem ter destruído drone do Irã que tentava instalar minas no Estreito de Ormuz"
  ],
  "jogos": {
   "proximo": {

@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-01T12:03:18.329Z",
+ "atualizado": "2026-12-02T11:10:29.415Z",
  "clima": {
-  "temp": 21,
-  "max": 31,
-  "min": 20,
-  "cond": "nuvens",
-  "texto": "Nublado"
+  "temp": 26,
+  "max": 32,
+  "min": 22,
+  "cond": "sol",
+  "texto": "Poucas nuvens"
  },
  "noticias": [
-  "Tecnologia: Como proteger suas contas com gerenciadores de senhas e chaves de acesso; VÍDEO",
-  "Mundo: VÍDEO: sessão em tribunal em Kiev é interrompida por ataque com míssil da Rússia",
-  "Tecnologia: Canadá detecta ataque cibernético com ferramentas de IA",
-  "Mundo: Filha de Kim esquia em meio ao luxo e expõe as desigualdades na Coreia do Norte",
-  "Tecnologia: Nvidia coloca direção de conformidade sob Huang em meio a pressão com supostos envios de chips à China",
-  "Mundo: O que é a remigração, polêmica proposta de partido de direita radical na Espanha que avança na Europa",
-  "Tecnologia: Agência de cibersegurança alemã investiga se criptografia usada por bancos foi comprometida",
-  "Mundo: Putin ignora pedido de Trump e volta a atacar centro de Kiev; 4 morrem e mais de 30 ficam feridos",
-  "Tecnologia: Anthropic cria regra para impedir que sua IA se desenvolva muito rápido",
-  "Mundo: Opositor israelense Eisenkot conversa com Trump após fim das negociações com Netanyahu"
+  "Tecnologia: CEO da Nvidia admitiu desvio de chips para a China, diz congressista dos EUA",
+  "Mundo: Cirurgião francês Alain Carpentier, pioneiro da cirurgia cardíaca, morre aos 93 anos",
+  "Tecnologia: Pais processam Google para tirar IA Gemini de ferramentas educacionais nos EUA",
+  "Mundo: As imagens do julgamento em massa de mais de 560 acusados de participar de gangue em El Salvador",
+  "Tecnologia: Executiva apontada como segundo affair de Jensen Huang está afastada da Nvidia, diz agência",
+  "Mundo: Papa Leão XIV condena ataques 'racistas' de colonos israelenses a igrejas na Cisjordânia",
+  "Tecnologia: As supostas fragilidades na tecnologia de criptografia que a Anthropic diz ter descoberto - e o que isso diz sobre o futuro da segurança digital",
+  "Mundo: China diz se opor à corrida armamentista e à militarização do espaço sideral",
+  "Tecnologia: Mais de um ano após vídeo de Felca sobre adultização, canais com milhões de inscritos estão voltando ao YouTube",
+  "Mundo: Há risco de guerra da Ucrânia se espalhar para outros países, dizem EUA: 'Muito preocupados'"
  ],
  "jogos": {
   "proximo": {

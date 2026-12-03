@@ -1,50 +1,38 @@
 {
- "atualizado": "2026-12-02T11:10:29.415Z",
+ "atualizado": "2026-12-03T13:44:20.291Z",
  "clima": {
-  "temp": 26,
-  "max": 32,
-  "min": 22,
-  "cond": "sol",
-  "texto": "Poucas nuvens"
+  "temp": 25,
+  "max": 28,
+  "min": 19,
+  "cond": "nuvens",
+  "texto": "Nublado"
  },
  "noticias": [
-  "Tecnologia: CEO da Nvidia admitiu desvio de chips para a China, diz congressista dos EUA",
-  "Mundo: Cirurgião francês Alain Carpentier, pioneiro da cirurgia cardíaca, morre aos 93 anos",
-  "Tecnologia: Pais processam Google para tirar IA Gemini de ferramentas educacionais nos EUA",
-  "Mundo: As imagens do julgamento em massa de mais de 560 acusados de participar de gangue em El Salvador",
-  "Tecnologia: Executiva apontada como segundo affair de Jensen Huang está afastada da Nvidia, diz agência",
-  "Mundo: Papa Leão XIV condena ataques 'racistas' de colonos israelenses a igrejas na Cisjordânia",
-  "Tecnologia: As supostas fragilidades na tecnologia de criptografia que a Anthropic diz ter descoberto - e o que isso diz sobre o futuro da segurança digital",
-  "Mundo: China diz se opor à corrida armamentista e à militarização do espaço sideral",
-  "Tecnologia: Mais de um ano após vídeo de Felca sobre adultização, canais com milhões de inscritos estão voltando ao YouTube",
-  "Mundo: Há risco de guerra da Ucrânia se espalhar para outros países, dizem EUA: 'Muito preocupados'"
+  "Tecnologia: Muse, IA da Meta que pode enviar e-mails e reservar viagens por você, chega ao Brasil com versão grátis",
+  "Mundo: Rússia ameaça usar 'princípio da reciprocidade' após EUA prenderam jornalista russo",
+  "Tecnologia: Meta pode ser multada pela UE por não proteger usuários do Facebook e Instagram contra golpes",
+  "Mundo: Terremoto de 5,4 atinge a Turquia",
+  "Tecnologia: 'Não ignorem isso': gigantes da tecnologia fazem alerta conjunto sobre os impactos da IA na segurança digital",
+  "Mundo: Policiais nos EUA acham cobra, tartaruga gigante e filhotes de raposa em carro de homem desmaiado; VÍDEO",
+  "Tecnologia: Privacy passa a ter vídeos gratuitos para 'bloquear' a vantagem do X na divulgação de conteúdo 18+",
+  "Mundo: Direita e extrema direita iniciam negociações para formar governo na Espanha",
+  "Tecnologia: Buffett comparava a IA a armas nucleares: como o megainvestidor via o futuro da tecnologia?",
+  "Mundo: Governo do Reino Unido nega proteção oficial ao príncipe Harry, diz imprensa britânica"
  ],
  "jogos": {
   "proximo": {
-   "quando": "2026-12-03T00:30Z",
-   "casa": "Athletico-PR",
-   "fora": "São Paulo",
-   "siglaCasa": "CAP",
-   "siglaFora": "SAO",
-   "emCasa": false,
-   "campeonato": "Brasileirão",
-   "local": "Arena da Baixada",
+   "quando": "2027-01-10T20:00Z",
+   "casa": "São Paulo",
+   "fora": "Mirassol",
+   "siglaCasa": "SAO",
+   "siglaFora": "MIR",
+   "emCasa": true,
+   "campeonato": "Paulistão",
+   "local": "",
    "placar": null,
    "estado": "pre"
   },
   "seguintes": [
-   {
-    "quando": "2027-01-10T20:00Z",
-    "casa": "São Paulo",
-    "fora": "Mirassol",
-    "siglaCasa": "SAO",
-    "siglaFora": "MIR",
-    "emCasa": true,
-    "campeonato": "Paulistão",
-    "local": "",
-    "placar": null,
-    "estado": "pre"
-   },
    {
     "quando": "2027-01-13T20:00Z",
     "casa": "Portuguesa",
@@ -52,6 +40,18 @@
     "siglaCasa": "PTG",
     "siglaFora": "SAO",
     "emCasa": false,
+    "campeonato": "Paulistão",
+    "local": "",
+    "placar": null,
+    "estado": "pre"
+   },
+   {
+    "quando": "2027-01-17T20:00Z",
+    "casa": "São Paulo",
+    "fora": "Corinthians",
+    "siglaCasa": "SAO",
+    "siglaFora": "COR",
+    "emCasa": true,
     "campeonato": "Paulistão",
     "local": "",
     "placar": null,

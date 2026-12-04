@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-03T13:44:20.291Z",
+ "atualizado": "2026-12-04T08:29:22.305Z",
  "clima": {
-  "temp": 25,
-  "max": 28,
-  "min": 19,
+  "temp": 18,
+  "max": 29,
+  "min": 18,
   "cond": "nuvens",
   "texto": "Nublado"
  },
  "noticias": [
-  "Tecnologia: Muse, IA da Meta que pode enviar e-mails e reservar viagens por você, chega ao Brasil com versão grátis",
-  "Mundo: Rússia ameaça usar 'princípio da reciprocidade' após EUA prenderam jornalista russo",
-  "Tecnologia: Meta pode ser multada pela UE por não proteger usuários do Facebook e Instagram contra golpes",
-  "Mundo: Terremoto de 5,4 atinge a Turquia",
-  "Tecnologia: 'Não ignorem isso': gigantes da tecnologia fazem alerta conjunto sobre os impactos da IA na segurança digital",
-  "Mundo: Policiais nos EUA acham cobra, tartaruga gigante e filhotes de raposa em carro de homem desmaiado; VÍDEO",
-  "Tecnologia: Privacy passa a ter vídeos gratuitos para 'bloquear' a vantagem do X na divulgação de conteúdo 18+",
-  "Mundo: Direita e extrema direita iniciam negociações para formar governo na Espanha",
-  "Tecnologia: Buffett comparava a IA a armas nucleares: como o megainvestidor via o futuro da tecnologia?",
-  "Mundo: Governo do Reino Unido nega proteção oficial ao príncipe Harry, diz imprensa britânica"
+  "Tecnologia: IA ajuda a provar hipótese matemática de 167 anos e reacende debate sobre o papel humano nos avanços intelectuais",
+  "Mundo: Como mistério envolvendo marinheiro pode mudar o número oficial de vítimas do Titanic",
+  "Tecnologia: De conflitos de interesse à resistência da China: o que pode barrar a fusão entre Tesla e SpaceX",
+  "Mundo: Lula e Milei frente a frente: relembre os ataques e a crise diplomática entre os países",
+  "Tecnologia: O escândalo da Nvidia e a guerra tecnológica entre Estados Unidos e China - O Assunto #1859",
+  "Mundo: Cúpula do Mercosul reúne líderes em meio a desgaste entre Lula e Milei e impasse comercial",
+  "Tecnologia: Justiça autoriza Discord a retomar lives para maiores de 18 anos",
+  "Mundo: Adversário de Maduro nas eleições, Edmundo González retorna à Venezuela após 2 anos no exílio",
+  "Tecnologia: Secretaria de Educação do Paraná é alvo de processo administrativo da ANPD por uso de reconhecimento facial dos estudantes para registrar frequência",
+  "Mundo: Juíza suspende lei de referendo que proíbe meninas trans de competir em esportes femininos nos EUA"
  ],
  "jogos": {
   "proximo": {

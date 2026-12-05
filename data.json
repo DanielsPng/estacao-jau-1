@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-05T17:26:15.945Z",
+ "atualizado": "2026-12-05T23:25:40.857Z",
  "clima": {
-  "temp": 21,
-  "max": 21,
+  "temp": 20,
+  "max": 22,
   "min": 19,
   "cond": "chuva",
   "texto": "Chuva"
  },
  "noticias": [
   "Tecnologia: Como é o jato executivo que entrou para o Guinness como o mais rápido do mundo",
-  "Mundo: Comboio da líder da oposição venezuelana María Corina Machado é alvo de pedradas e garrafadas",
+  "Mundo: Trump se manifesta após execução por fuzilamento de ex-major nos EUA",
   "Tecnologia: Como desenvolvimento da IA ameaça segurança da internet — e até que ponto devemos realmente nos preocupar?",
-  "Mundo: Quem é Nidal Hasan, ex-major que deve ser o 1º militar fuzilado pelas Forças Armadas dos EUA desde 1945",
+  "Mundo: Trump renomeia floresta e manda rebatizar montanha na Califórnia em homenagem a John Wayne",
   "Tecnologia: Comprou celular? Como migrar os dados do antigo para o novo smartphone",
-  "Mundo: Canadense sobrevoa Cuba com cachorro e joga panfletos pedindo eleições livres",
+  "Mundo: 'Não há como se preparar': os relatos de americanos que testemunharam execuções por fuzilamento",
   "Tecnologia: IA da Meta pode dedurar quem não te segue de volta no Instagram; veja como fazer",
-  "Mundo: De Billie Holiday a mecânicos e boxeador que não pagou imposto: a extensa lista de perdoados por Trump",
+  "Mundo: Ex-major fuzilado nos EUA cometeu atentado contra base militar em 2009",
   "Tecnologia: TikTok mostra o que mais fez sucesso em 2026; confira rankings do Brasil e do mundo",
-  "Mundo: Pelotão, 70 testemunhas, mesma base militar: como será o 1º fuzilamento nos EUA desde a 2ª Guerra Mundial"
+  "Mundo: EUA executam por fuzilamento ex-major condenado por atentado a base militar"
  ],
  "jogos": {
   "proximo": {

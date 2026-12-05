@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-05T00:04:24.872Z",
+ "atualizado": "2026-12-05T08:17:11.357Z",
  "clima": {
-  "temp": 23,
-  "max": 28,
-  "min": 17,
-  "cond": "nuvens",
-  "texto": "Nublado"
+  "temp": 19,
+  "max": 21,
+  "min": 19,
+  "cond": "chuva",
+  "texto": "Chuva"
  },
  "noticias": [
+  "Tecnologia: Como é o jato executivo que entrou para o Guinness como o mais rápido do mundo",
+  "Mundo: Educação, trabalho e circulação: relembre como o Talibã restringiu a vida das mulheres no Afeganistão",
+  "Tecnologia: Como desenvolvimento da IA ameaça segurança da internet — e até que ponto devemos realmente nos preocupar?",
+  "Mundo: 'Uma linha vermelha está sendo cruzada': como a imprensa argentina repercutiu o atrito entre Lula e Milei no Mercosul",
+  "Tecnologia: Comprou celular? Como migrar os dados do antigo para o novo smartphone",
+  "Mundo: EUA fazem hoje execução por fuzilamento: saiba quais países adotam o método pelo mundo",
   "Tecnologia: IA da Meta pode dedurar quem não te segue de volta no Instagram; veja como fazer",
-  "Mundo: Caça F-16 dos EUA cai perto do Estreito de Ormuz, e piloto é resgatado por barco-robô, diz jornal",
+  "Mundo: Trump anuncia Michael Waltz como novo porta-voz da Casa Branca a partir de janeiro de 2027",
   "Tecnologia: TikTok mostra o que mais fez sucesso em 2026; confira rankings do Brasil e do mundo",
-  "Mundo: VÍDEO: Milei quebra martelo do Mercosul ao encerrar encontro de presidentes",
-  "Tecnologia: Trump defende Jensen Huang um dia após CEO da Nvidia ser interrogado no Congresso americano",
-  "Mundo: Comunicado conjunto do Mercosul não inclui divergência entre Lula e Milei sobre negociações fora do bloco",
-  "Tecnologia: Supermercado australiano diz que dados de até 14 milhões de clientes podem ter sido expostos em ataque hacker",
-  "Mundo: Telegrama que comunicou ataque a Pearl Harbor é recuperado após quase 85 anos nos EUA, diz jornal",
-  "Tecnologia: Bitcoin atinge mínima em dois anos em meio a temores sobre criptografia por IA",
-  "Mundo: É #FAKE que vídeo de tremor em apartamento na Turquia foi gravado durante terremoto em 2026; cena ocorreu no ano anterior"
+  "Mundo: EUA fazem neste sábado a 1ª execução militar por fuzilamento desde a Segunda Guerra"
  ],
  "jogos": {
   "proximo": {

@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-04T17:22:09.273Z",
+ "atualizado": "2026-12-05T00:04:24.872Z",
  "clima": {
-  "temp": 29,
-  "max": 29,
+  "temp": 23,
+  "max": 28,
   "min": 17,
   "cond": "nuvens",
   "texto": "Nublado"
  },
  "noticias": [
+  "Tecnologia: IA da Meta pode dedurar quem não te segue de volta no Instagram; veja como fazer",
+  "Mundo: Caça F-16 dos EUA cai perto do Estreito de Ormuz, e piloto é resgatado por barco-robô, diz jornal",
   "Tecnologia: TikTok mostra o que mais fez sucesso em 2026; confira rankings do Brasil e do mundo",
-  "Mundo: Partido Democrata atinge marca de 260 cadeiras na Câmara dos EUA",
+  "Mundo: VÍDEO: Milei quebra martelo do Mercosul ao encerrar encontro de presidentes",
   "Tecnologia: Trump defende Jensen Huang um dia após CEO da Nvidia ser interrogado no Congresso americano",
-  "Mundo: Cúpula do Mercosul reúne líderes em meio a desgaste entre Lula e Milei e impasse comercial",
+  "Mundo: Comunicado conjunto do Mercosul não inclui divergência entre Lula e Milei sobre negociações fora do bloco",
   "Tecnologia: Supermercado australiano diz que dados de até 14 milhões de clientes podem ter sido expostos em ataque hacker",
-  "Mundo: Durante cúpula do Mercosul, Milei é o único líder a não parabenizar Lula por reeleição",
+  "Mundo: Telegrama que comunicou ataque a Pearl Harbor é recuperado após quase 85 anos nos EUA, diz jornal",
   "Tecnologia: Bitcoin atinge mínima em dois anos em meio a temores sobre criptografia por IA",
-  "Mundo: Restos mortais de 6 indígenas que morreram em 'zoológico humano' de Paris retornam à América do Sul após 134 anos",
-  "Tecnologia: IA ajuda a provar hipótese matemática de 167 anos e reacende debate sobre o papel humano nos avanços intelectuais",
-  "Mundo: Cúpula do Mercosul inverte ordem de chegada de presidentes e evita encontro entre Lula e Milei"
+  "Mundo: É #FAKE que vídeo de tremor em apartamento na Turquia foi gravado durante terremoto em 2026; cena ocorreu no ano anterior"
  ],
  "jogos": {
   "proximo": {

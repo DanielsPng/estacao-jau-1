@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-06T13:51:38.845Z",
+ "atualizado": "2026-12-06T21:42:46.677Z",
  "clima": {
-  "temp": 23,
-  "max": 26,
+  "temp": 21,
+  "max": 25,
   "min": 19,
   "cond": "chuva",
   "texto": "Chuva"
  },
  "noticias": [
   "Tecnologia: Caso Nvidia: ao comentar sobre Alice Huang, chefe da CIA diz que chineses são obrigados a compartilhar informações com Pequim",
-  "Mundo: Como a China mantém sua influência na América Latina em plena disputa geopolítica com os EUA",
+  "Mundo: EUA confirmam que caça F-16 foi atingido por engano por outra aeronave americana em Ormuz",
   "Tecnologia: Meta remove mais de 1,5 milhão de contas de menores na Austrália após proibição de redes sociais",
-  "Mundo: Caso Nvidia: ao comentar sobre Alice Huang, chefe da CIA diz que chineses são obrigados a compartilhar informações com Pequim",
+  "Mundo: Líder da oposição em Israel, Eisenkot anuncia acordo que pode tirar Netanyahu do poder",
   "Tecnologia: Cansado de robôs te ligando? Saiba como fazer seu celular atender sozinho e filtrar chamadas",
-  "Mundo: VÍDEO: drone russo atinge pessoas perto de árvore de Natal gigante na Ucrânia; ataque 'vil e brutal' deixou crianças feridas, diz Zelensky",
+  "Mundo: Milei acusa Lula de se unir aos que 'puseram duas bombas' na Argentina e critica discurso do petista no Mercosul",
   "Tecnologia: China tenta proibir que pessoas se apaixonem por robôs",
-  "Mundo: Navio-petroleiro pega fogo após atingir mina perto do Estreito de Ormuz, diz Irã",
+  "Mundo: Líder democrata no Senado dos EUA, Chuck Schumer vai se aposentar em 2028",
   "Tecnologia: Como a Nvidia virou uma máquina de fazer dinheiro avaliada em trilhões de dólares",
-  "Mundo: Israel diz ter matado chefe militar do Hamas em Gaza"
+  "Mundo: Líder da extrema-direita francesa defende aliança com Itália e Espanha para reformar União Europeia"
  ],
  "jogos": {
   "proximo": {

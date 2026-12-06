@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-06T04:13:36.951Z",
+ "atualizado": "2026-12-06T13:51:38.845Z",
  "clima": {
-  "temp": 19,
+  "temp": 23,
   "max": 26,
   "min": 19,
   "cond": "chuva",
   "texto": "Chuva"
  },
  "noticias": [
-  "Tecnologia: Como é o jato executivo que entrou para o Guinness como o mais rápido do mundo",
-  "Mundo: O que se sabe sobre execução por fuzilamento de ex-major nos EUA",
-  "Tecnologia: Como desenvolvimento da IA ameaça segurança da internet — e até que ponto devemos realmente nos preocupar?",
-  "Mundo: Trump se manifesta após execução por fuzilamento de ex-major nos EUA",
-  "Tecnologia: Comprou celular? Como migrar os dados do antigo para o novo smartphone",
-  "Mundo: Trump renomeia floresta e manda rebatizar montanha na Califórnia em homenagem a John Wayne",
-  "Tecnologia: IA da Meta pode dedurar quem não te segue de volta no Instagram; veja como fazer",
-  "Mundo: 'Não há como se preparar': os relatos de americanos que testemunharam execuções por fuzilamento",
-  "Tecnologia: TikTok mostra o que mais fez sucesso em 2026; confira rankings do Brasil e do mundo",
-  "Mundo: Ex-major fuzilado nos EUA cometeu atentado contra base militar em 2009"
+  "Tecnologia: Caso Nvidia: ao comentar sobre Alice Huang, chefe da CIA diz que chineses são obrigados a compartilhar informações com Pequim",
+  "Mundo: Como a China mantém sua influência na América Latina em plena disputa geopolítica com os EUA",
+  "Tecnologia: Meta remove mais de 1,5 milhão de contas de menores na Austrália após proibição de redes sociais",
+  "Mundo: Caso Nvidia: ao comentar sobre Alice Huang, chefe da CIA diz que chineses são obrigados a compartilhar informações com Pequim",
+  "Tecnologia: Cansado de robôs te ligando? Saiba como fazer seu celular atender sozinho e filtrar chamadas",
+  "Mundo: VÍDEO: drone russo atinge pessoas perto de árvore de Natal gigante na Ucrânia; ataque 'vil e brutal' deixou crianças feridas, diz Zelensky",
+  "Tecnologia: China tenta proibir que pessoas se apaixonem por robôs",
+  "Mundo: Navio-petroleiro pega fogo após atingir mina perto do Estreito de Ormuz, diz Irã",
+  "Tecnologia: Como a Nvidia virou uma máquina de fazer dinheiro avaliada em trilhões de dólares",
+  "Mundo: Israel diz ter matado chefe militar do Hamas em Gaza"
  ],
  "jogos": {
   "proximo": {

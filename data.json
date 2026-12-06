@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-05T23:25:40.857Z",
+ "atualizado": "2026-12-06T04:13:36.951Z",
  "clima": {
-  "temp": 20,
-  "max": 22,
+  "temp": 19,
+  "max": 26,
   "min": 19,
   "cond": "chuva",
   "texto": "Chuva"
  },
  "noticias": [
   "Tecnologia: Como é o jato executivo que entrou para o Guinness como o mais rápido do mundo",
-  "Mundo: Trump se manifesta após execução por fuzilamento de ex-major nos EUA",
+  "Mundo: O que se sabe sobre execução por fuzilamento de ex-major nos EUA",
   "Tecnologia: Como desenvolvimento da IA ameaça segurança da internet — e até que ponto devemos realmente nos preocupar?",
-  "Mundo: Trump renomeia floresta e manda rebatizar montanha na Califórnia em homenagem a John Wayne",
+  "Mundo: Trump se manifesta após execução por fuzilamento de ex-major nos EUA",
   "Tecnologia: Comprou celular? Como migrar os dados do antigo para o novo smartphone",
-  "Mundo: 'Não há como se preparar': os relatos de americanos que testemunharam execuções por fuzilamento",
+  "Mundo: Trump renomeia floresta e manda rebatizar montanha na Califórnia em homenagem a John Wayne",
   "Tecnologia: IA da Meta pode dedurar quem não te segue de volta no Instagram; veja como fazer",
-  "Mundo: Ex-major fuzilado nos EUA cometeu atentado contra base militar em 2009",
+  "Mundo: 'Não há como se preparar': os relatos de americanos que testemunharam execuções por fuzilamento",
   "Tecnologia: TikTok mostra o que mais fez sucesso em 2026; confira rankings do Brasil e do mundo",
-  "Mundo: EUA executam por fuzilamento ex-major condenado por atentado a base militar"
+  "Mundo: Ex-major fuzilado nos EUA cometeu atentado contra base militar em 2009"
  ],
  "jogos": {
   "proximo": {

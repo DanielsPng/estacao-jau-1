@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-07T03:11:49.401Z",
+ "atualizado": "2026-12-07T14:03:29.164Z",
  "clima": {
-  "temp": 20,
+  "temp": 25,
   "max": 26,
   "min": 20,
   "cond": "chuva",
   "texto": "Chuva"
  },
  "noticias": [
+  "Tecnologia: Tesla e SpaceX não chegam a acordo sobre fusão e encerram negociações",
+  "Mundo: Irã permite às mulheres obter habilitação para motocicletas",
+  "Tecnologia: LG retoma produção em 7 fábricas após ataque cibernético",
+  "Mundo: Criminosos armados invadem hospital na Bolívia para tentar resgatar 'Pablo Escobar de Goiás'; vídeo",
+  "Tecnologia: LG suspende produção em fábricas do mundo após ataque hacker",
+  "Mundo: Por que Eisenkot preferiu apostar alto e anunciar um governo ainda minoritário em Israel?",
+  "Tecnologia: Meta Muse e ChatGPT Dot: como funcionam as IAs que trabalham por você",
+  "Mundo: 'A Rússia odeia vocês': Zelensky alerta governo do Reino Unido sobre possíveis ataques russos",
   "Tecnologia: Caso Nvidia: ao comentar sobre Alice Huang, chefe da CIA diz que chineses são obrigados a compartilhar informações com Pequim",
-  "Mundo: 6 fatos sobre Gadi Eisenkot, ex-general que pode tirar Netanyahu do poder em Israel",
-  "Tecnologia: Meta remove mais de 1,5 milhão de contas de menores na Austrália após proibição de redes sociais",
-  "Mundo: EUA confirmam que caça F-16 foi atingido por engano por outra aeronave americana em Ormuz",
-  "Tecnologia: Cansado de robôs te ligando? Saiba como fazer seu celular atender sozinho e filtrar chamadas",
-  "Mundo: Líder da oposição em Israel, Eisenkot anuncia acordo que pode tirar Netanyahu do poder",
-  "Tecnologia: China tenta proibir que pessoas se apaixonem por robôs",
-  "Mundo: Milei acusa Lula de se unir aos que 'puseram duas bombas' na Argentina e critica discurso do petista no Mercosul",
-  "Tecnologia: Como a Nvidia virou uma máquina de fazer dinheiro avaliada em trilhões de dólares",
-  "Mundo: Líder democrata no Senado dos EUA, Chuck Schumer vai se aposentar em 2028"
+  "Mundo: Com EUA de olho, China exibe jatos de guerra furtivos em feira militar e diz ter inaugurado 'nova era' de armamentos; VÍDEO"
  ],
  "jogos": {
   "proximo": {

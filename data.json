@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-06T21:42:46.677Z",
+ "atualizado": "2026-12-07T03:11:49.401Z",
  "clima": {
-  "temp": 21,
-  "max": 25,
-  "min": 19,
+  "temp": 20,
+  "max": 26,
+  "min": 20,
   "cond": "chuva",
   "texto": "Chuva"
  },
  "noticias": [
   "Tecnologia: Caso Nvidia: ao comentar sobre Alice Huang, chefe da CIA diz que chineses são obrigados a compartilhar informações com Pequim",
-  "Mundo: EUA confirmam que caça F-16 foi atingido por engano por outra aeronave americana em Ormuz",
+  "Mundo: 6 fatos sobre Gadi Eisenkot, ex-general que pode tirar Netanyahu do poder em Israel",
   "Tecnologia: Meta remove mais de 1,5 milhão de contas de menores na Austrália após proibição de redes sociais",
-  "Mundo: Líder da oposição em Israel, Eisenkot anuncia acordo que pode tirar Netanyahu do poder",
+  "Mundo: EUA confirmam que caça F-16 foi atingido por engano por outra aeronave americana em Ormuz",
   "Tecnologia: Cansado de robôs te ligando? Saiba como fazer seu celular atender sozinho e filtrar chamadas",
-  "Mundo: Milei acusa Lula de se unir aos que 'puseram duas bombas' na Argentina e critica discurso do petista no Mercosul",
+  "Mundo: Líder da oposição em Israel, Eisenkot anuncia acordo que pode tirar Netanyahu do poder",
   "Tecnologia: China tenta proibir que pessoas se apaixonem por robôs",
-  "Mundo: Líder democrata no Senado dos EUA, Chuck Schumer vai se aposentar em 2028",
+  "Mundo: Milei acusa Lula de se unir aos que 'puseram duas bombas' na Argentina e critica discurso do petista no Mercosul",
   "Tecnologia: Como a Nvidia virou uma máquina de fazer dinheiro avaliada em trilhões de dólares",
-  "Mundo: Líder da extrema-direita francesa defende aliança com Itália e Espanha para reformar União Europeia"
+  "Mundo: Líder democrata no Senado dos EUA, Chuck Schumer vai se aposentar em 2028"
  ],
  "jogos": {
   "proximo": {

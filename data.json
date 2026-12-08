@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-07T14:03:29.164Z",
+ "atualizado": "2026-12-08T03:43:25.701Z",
  "clima": {
-  "temp": 25,
-  "max": 26,
+  "temp": 20,
+  "max": 28,
   "min": 20,
-  "cond": "chuva",
-  "texto": "Chuva"
+  "cond": "sol",
+  "texto": "Poucas nuvens"
  },
  "noticias": [
+  "Tecnologia: Como vai funcionar proibição de redes sociais para menores de 16 anos no Reino Unido",
+  "Mundo: A troca de poder em Israel e a Era Netanyahu próxima ao fim - O Assunto #1861",
+  "Tecnologia: Produtores rurais ricos, bancos e Big Techs: quem vai pagar mais imposto com novo pacote de ajuste do Lula?",
+  "Mundo: Como vai funcionar proibição de redes sociais para menores de 16 anos no Reino Unido",
+  "Tecnologia: Trump vai usar R$ 2 bilhões de acordo com TikTok para construir Arco do Triunfo nos EUA",
+  "Mundo: O tema espinhoso que ameaça os planos do rival de Netanyahu para formar governo em Israel",
+  "Tecnologia: Nestlé investiga possível ataque hacker após série de incidentes em empresas pelo mundo",
+  "Mundo: Polícia da Austrália prende homem suspeito de espionagem para a China",
   "Tecnologia: Tesla e SpaceX não chegam a acordo sobre fusão e encerram negociações",
-  "Mundo: Irã permite às mulheres obter habilitação para motocicletas",
-  "Tecnologia: LG retoma produção em 7 fábricas após ataque cibernético",
-  "Mundo: Criminosos armados invadem hospital na Bolívia para tentar resgatar 'Pablo Escobar de Goiás'; vídeo",
-  "Tecnologia: LG suspende produção em fábricas do mundo após ataque hacker",
-  "Mundo: Por que Eisenkot preferiu apostar alto e anunciar um governo ainda minoritário em Israel?",
-  "Tecnologia: Meta Muse e ChatGPT Dot: como funcionam as IAs que trabalham por você",
-  "Mundo: 'A Rússia odeia vocês': Zelensky alerta governo do Reino Unido sobre possíveis ataques russos",
-  "Tecnologia: Caso Nvidia: ao comentar sobre Alice Huang, chefe da CIA diz que chineses são obrigados a compartilhar informações com Pequim",
-  "Mundo: Com EUA de olho, China exibe jatos de guerra furtivos em feira militar e diz ter inaugurado 'nova era' de armamentos; VÍDEO"
+  "Mundo: EUA preparam suspensão de ajuda à Ucrânia e retirada de tropas da Europa em caso de 'shutdown', diz jornal"
  ],
  "jogos": {
   "proximo": {

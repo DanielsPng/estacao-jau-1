@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-10T04:29:58.867Z",
+ "atualizado": "2026-12-10T20:06:26.232Z",
  "clima": {
-  "temp": 22,
+  "temp": 24,
   "max": 27,
   "min": 21,
   "cond": "chuva",
-  "texto": "Chuva"
+  "texto": "Tempestade"
  },
  "noticias": [
-  "Tecnologia: Quanta água e energia o ChatGPT gasta? OpenAI divulga dados sobre impacto ambiental de sua IA",
-  "Mundo: Parlamento de Israel vota nesta quinta para formar novo governo e pode encerrar 'Era Netanyahu' no poder",
-  "Tecnologia: Jensen Huang, CEO da Nvidia, terá salário de apenas US$ 1 por ano até 2028",
-  "Mundo: Quem é Gadi Eisenkot, ex-general que perdeu filho em Gaza e pode tirar Netanyahu do poder em Israel",
-  "Tecnologia: Brasil tem 535 data centers em operação, revela estudo inédito",
-  "Mundo: Senado dos EUA rejeita pacote que evitaria paralisação do governo",
-  "Tecnologia: Anthropic vai impedir usuários de desenvolver métodos novos ou aprimorados para quebrar criptografia",
-  "Mundo: Voo que saiu do Brasil tem todos os 268 passageiros fiscalizados em operação antidrogas na França",
-  "Tecnologia: ChatGPT ajudou autora de massacre em escola no Canadá a evitar ser descoberta, mostram registros",
-  "Mundo: Equador recupera crocodilos usados por facção para desaparecer com corpos de vítimas"
+  "Tecnologia: Qual foi o papel do ChatGPT na chacina em uma escola do Canadá?",
+  "Mundo: Ataques hackers atingem Nestlé, sistemas de seguro-desemprego dos EUA e aeroporto de Singapura",
+  "Tecnologia: Por que Netflix, YouTube e redes sociais vão pagar mais impostos no Brasil — e o que isso muda pra você",
+  "Mundo: Antes de votação que pode tirá-lo do poder, Netanyahu ataca rival e promete voltar em um próximo governo",
+  "Tecnologia: DeepSeek mira IPO de US$ 250 bilhões e quer entrar para o grupo das gigantes da IA até fevereiro, diz agência",
+  "Mundo: Milei promulga reforma do Banco Central da Argentina; veja o que muda e os efeitos esperados",
+  "Tecnologia: Ataques hackers atingem Nestlé, sistemas de seguro-desemprego dos EUA e aeroporto de Singapura",
+  "Mundo: Eisenkot discursa no Parlamento de Israel antes de votação que pode torná-lo premiê e promete 'tempo de cura'",
+  "Tecnologia: SpaceX anuncia projeto de superinteligência artificial e prevê US$ 164 bilhões em investimentos",
+  "Mundo: Aliado de longa data de Netanyahu, Trump diz que Eisenkot será um 'excelente' primeiro-ministro de Israel"
  ],
  "jogos": {
   "proximo": {

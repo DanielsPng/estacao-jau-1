@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-10T20:06:26.232Z",
+ "atualizado": "2026-12-11T10:34:06.734Z",
  "clima": {
   "temp": 24,
-  "max": 27,
+  "max": 31,
   "min": 21,
-  "cond": "chuva",
-  "texto": "Tempestade"
+  "cond": "sol",
+  "texto": "Poucas nuvens"
  },
  "noticias": [
+  "Tecnologia: Reino Unido investiga possível vazamento de passaportes da família real na internet",
+  "Mundo: Papa Leão XIV pede que líderes católicos cooperem com as autoridades civis em casos de abuso sexual",
+  "Tecnologia: Taxação e regulação das big techs: entenda o que pode mudar para usuários e consumidores",
+  "Mundo: Cidadania espanhola ficará mais distante para brasileiros com novo governo de direita?",
+  "Tecnologia: Em meio a ataques hackers, Nova Zelândia recomenda ter conta em mais de um banco",
+  "Mundo: Netanyahu convoca protesto contra governo Eisenkot após perder cargo de premiê de Israel",
   "Tecnologia: Qual foi o papel do ChatGPT na chacina em uma escola do Canadá?",
-  "Mundo: Ataques hackers atingem Nestlé, sistemas de seguro-desemprego dos EUA e aeroporto de Singapura",
+  "Mundo: Pai de Meghan Markle nega acusações de posse de pornografia infantil nos EUA",
   "Tecnologia: Por que Netflix, YouTube e redes sociais vão pagar mais impostos no Brasil — e o que isso muda pra você",
-  "Mundo: Antes de votação que pode tirá-lo do poder, Netanyahu ataca rival e promete voltar em um próximo governo",
-  "Tecnologia: DeepSeek mira IPO de US$ 250 bilhões e quer entrar para o grupo das gigantes da IA até fevereiro, diz agência",
-  "Mundo: Milei promulga reforma do Banco Central da Argentina; veja o que muda e os efeitos esperados",
-  "Tecnologia: Ataques hackers atingem Nestlé, sistemas de seguro-desemprego dos EUA e aeroporto de Singapura",
-  "Mundo: Eisenkot discursa no Parlamento de Israel antes de votação que pode torná-lo premiê e promete 'tempo de cura'",
-  "Tecnologia: SpaceX anuncia projeto de superinteligência artificial e prevê US$ 164 bilhões em investimentos",
-  "Mundo: Aliado de longa data de Netanyahu, Trump diz que Eisenkot será um 'excelente' primeiro-ministro de Israel"
+  "Mundo: Reino Unido investiga possível vazamento de passaportes da família real na internet"
  ],
  "jogos": {
   "proximo": {

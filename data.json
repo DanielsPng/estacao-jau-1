@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-11T10:34:06.734Z",
+ "atualizado": "2026-12-12T04:02:10.322Z",
  "clima": {
-  "temp": 24,
-  "max": 31,
-  "min": 21,
-  "cond": "sol",
-  "texto": "Poucas nuvens"
+  "temp": 22,
+  "max": 29,
+  "min": 22,
+  "cond": "chuva",
+  "texto": "Chuva"
  },
  "noticias": [
-  "Tecnologia: Reino Unido investiga possível vazamento de passaportes da família real na internet",
-  "Mundo: Papa Leão XIV pede que líderes católicos cooperem com as autoridades civis em casos de abuso sexual",
+  "Tecnologia: Estado americano declara situação de emergência após onda de ataques cibernéticos",
+  "Mundo: Ação militar dos EUA em Cuba aguarda aprovação de Trump e pode acontecer antes do Ano Novo, diz revista",
+  "Tecnologia: Mark Zuckerberg, CEO da Meta, anuncia que será pai pela quarta vez",
+  "Mundo: Israel tem novo governo, e Gadi Eisenkot faz de investigação sobre ataques do Hamas uma prioridade",
+  "Tecnologia: 'Hacker do bem' diz ter vazado passaportes do príncipe Harry, Meghan, Bill Gates e Angelina Jolie; Reino Unido investiga",
+  "Mundo: Britânica que substituiu brasileira como pessoa mais velha do mundo morre aos 117 anos",
   "Tecnologia: Taxação e regulação das big techs: entenda o que pode mudar para usuários e consumidores",
-  "Mundo: Cidadania espanhola ficará mais distante para brasileiros com novo governo de direita?",
+  "Mundo: Governo Trump pressiona líderes de Cuba a deixar ilha e se exilar na Turquia, diz jornal",
   "Tecnologia: Em meio a ataques hackers, Nova Zelândia recomenda ter conta em mais de um banco",
-  "Mundo: Netanyahu convoca protesto contra governo Eisenkot após perder cargo de premiê de Israel",
-  "Tecnologia: Qual foi o papel do ChatGPT na chacina em uma escola do Canadá?",
-  "Mundo: Pai de Meghan Markle nega acusações de posse de pornografia infantil nos EUA",
-  "Tecnologia: Por que Netflix, YouTube e redes sociais vão pagar mais impostos no Brasil — e o que isso muda pra você",
-  "Mundo: Reino Unido investiga possível vazamento de passaportes da família real na internet"
+  "Mundo: Homem ameaça manifestantes contrários a Milei com motosserra em Mar del Plata, na Argentina"
  ],
  "jogos": {
   "proximo": {

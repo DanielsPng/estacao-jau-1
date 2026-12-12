@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-12T04:02:10.322Z",
+ "atualizado": "2026-12-12T19:58:57.931Z",
  "clima": {
-  "temp": 22,
-  "max": 29,
-  "min": 22,
+  "temp": 25,
+  "max": 30,
+  "min": 21,
   "cond": "chuva",
-  "texto": "Chuva"
+  "texto": "Tempestade"
  },
  "noticias": [
+  "Tecnologia: Ataques hackers expõem dados de mais de 575 mil passageiros de companhias aéreas na Europa",
+  "Mundo: Recém-nascido sobrevive a ataque israelense que matou seus pais em Gaza",
+  "Tecnologia: Autoridade de Energia Atômica britânica sofre ataque cibernético",
+  "Mundo: Promotores pedem prisão perpétua para Luigi Mangione por morte de CEO nos EUA",
+  "Tecnologia: Dario Amodei, CEO da Anthropic, conversa com cavalo para tomar decisões: 'É surpreendentemente eficaz'",
+  "Mundo: Centenas de visitantes vão a zoológico no Japão prestar homenagem ao macaco Punch",
   "Tecnologia: Estado americano declara situação de emergência após onda de ataques cibernéticos",
-  "Mundo: Ação militar dos EUA em Cuba aguarda aprovação de Trump e pode acontecer antes do Ano Novo, diz revista",
+  "Mundo: Milhares protestam na Alemanha após vitória da extrema direita em eleição estadual",
   "Tecnologia: Mark Zuckerberg, CEO da Meta, anuncia que será pai pela quarta vez",
-  "Mundo: Israel tem novo governo, e Gadi Eisenkot faz de investigação sobre ataques do Hamas uma prioridade",
-  "Tecnologia: 'Hacker do bem' diz ter vazado passaportes do príncipe Harry, Meghan, Bill Gates e Angelina Jolie; Reino Unido investiga",
-  "Mundo: Britânica que substituiu brasileira como pessoa mais velha do mundo morre aos 117 anos",
-  "Tecnologia: Taxação e regulação das big techs: entenda o que pode mudar para usuários e consumidores",
-  "Mundo: Governo Trump pressiona líderes de Cuba a deixar ilha e se exilar na Turquia, diz jornal",
-  "Tecnologia: Em meio a ataques hackers, Nova Zelândia recomenda ter conta em mais de um banco",
-  "Mundo: Homem ameaça manifestantes contrários a Milei com motosserra em Mar del Plata, na Argentina"
+  "Mundo: Trump e Xi Jinping terão jantar bilateral em meio a tensões comerciais entre EUA e China"
  ],
  "jogos": {
   "proximo": {

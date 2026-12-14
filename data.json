@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-14T00:04:52.402Z",
+ "atualizado": "2026-12-14T14:46:41.599Z",
  "clima": {
-  "temp": 24,
+  "temp": 32,
   "max": 32,
-  "min": 22,
+  "min": 23,
   "cond": "nuvens",
   "texto": "Nublado"
  },
  "noticias": [
+  "Tecnologia: Instagram, WhatsApp e outras plataformas da Meta têm instabilidade ao redor do mundo",
+  "Mundo: Israel fala em 'novo capítulo da relação' com o Brasil após saída de Netanyahu do poder",
   "Tecnologia: O 'apocalipse hacker' da IA está a caminho — veja como se preparar",
-  "Mundo: Trump terá primeiro encontro com novo premiê de Israel na Flórida; Irã e Gaza estarão na pauta",
+  "Mundo: Cúpula do G20: Trump, Lula e outros líderes se reúnem em Miami",
   "Tecnologia: Foto com o celular de ponta-cabeça: a imagem fica melhor ou é só um mito?",
-  "Mundo: Presidente da Comissão Europeia, Ursula von der Leyen, parabeniza novo premiê de Israel e sinaliza retomada das relações",
+  "Mundo: Vencedor das eleições na Espanha diz que extrema direita participará de transição de poder",
   "Tecnologia: Ataques hackers expõem dados de mais de 575 mil passageiros de companhias aéreas na Europa",
-  "Mundo: Governo dos EUA ameaça prender imigrantes no Natal com imagem de 'Papai Noel do ICE'",
+  "Mundo: Rússia anuncia cessar-fogo de Natal e de Ano Novo na guerra da Ucrânia",
   "Tecnologia: Autoridade de Energia Atômica britânica sofre ataque cibernético",
-  "Mundo: Presidente de Cuba diz que, enquanto partido estiver unido, nenhuma força no mundo será capaz de derrotá-lo",
-  "Tecnologia: Dario Amodei, CEO da Anthropic, conversa com cavalo para tomar decisões: 'É surpreendentemente eficaz'",
-  "Mundo: Corrida espacial expõe falhas nas leis que regulam o espaço"
+  "Mundo: Líderes começam a chegar para cúpula do G20"
  ],
  "jogos": {
   "proximo": {

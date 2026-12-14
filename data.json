@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-13T08:29:19.247Z",
+ "atualizado": "2026-12-14T00:04:52.402Z",
  "clima": {
-  "temp": 22,
-  "max": 30,
+  "temp": 24,
+  "max": 32,
   "min": 22,
-  "cond": "sol",
-  "texto": "Céu limpo"
+  "cond": "nuvens",
+  "texto": "Nublado"
  },
  "noticias": [
   "Tecnologia: O 'apocalipse hacker' da IA está a caminho — veja como se preparar",
-  "Mundo: A assassina que fugiu da prisão na Bélgica após trocar de roupa com a filha adolescente",
+  "Mundo: Trump terá primeiro encontro com novo premiê de Israel na Flórida; Irã e Gaza estarão na pauta",
   "Tecnologia: Foto com o celular de ponta-cabeça: a imagem fica melhor ou é só um mito?",
-  "Mundo: Ajuste fiscal aprofunda crise social na Argentina após três anos de governo Milei",
+  "Mundo: Presidente da Comissão Europeia, Ursula von der Leyen, parabeniza novo premiê de Israel e sinaliza retomada das relações",
   "Tecnologia: Ataques hackers expõem dados de mais de 575 mil passageiros de companhias aéreas na Europa",
-  "Mundo: Tigre é capturado após fugir de zoológico e passar 8 dias desaparecido na Índia",
+  "Mundo: Governo dos EUA ameaça prender imigrantes no Natal com imagem de 'Papai Noel do ICE'",
   "Tecnologia: Autoridade de Energia Atômica britânica sofre ataque cibernético",
-  "Mundo: Trump e Xi Jinping se preparam para novo encontro em meio a tensões entre EUA e China",
+  "Mundo: Presidente de Cuba diz que, enquanto partido estiver unido, nenhuma força no mundo será capaz de derrotá-lo",
   "Tecnologia: Dario Amodei, CEO da Anthropic, conversa com cavalo para tomar decisões: 'É surpreendentemente eficaz'",
-  "Mundo: Republicanos vencem na Louisiana e definem maioria democrata na Câmara dos EUA"
+  "Mundo: Corrida espacial expõe falhas nas leis que regulam o espaço"
  ],
  "jogos": {
   "proximo": {

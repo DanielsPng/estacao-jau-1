@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-14T14:46:41.599Z",
+ "atualizado": "2026-12-15T11:55:56.968Z",
  "clima": {
-  "temp": 32,
-  "max": 32,
-  "min": 23,
+  "temp": 27,
+  "max": 31,
+  "min": 21,
   "cond": "nuvens",
   "texto": "Nublado"
  },
  "noticias": [
-  "Tecnologia: Instagram, WhatsApp e outras plataformas da Meta têm instabilidade ao redor do mundo",
-  "Mundo: Israel fala em 'novo capítulo da relação' com o Brasil após saída de Netanyahu do poder",
-  "Tecnologia: O 'apocalipse hacker' da IA está a caminho — veja como se preparar",
-  "Mundo: Cúpula do G20: Trump, Lula e outros líderes se reúnem em Miami",
-  "Tecnologia: Foto com o celular de ponta-cabeça: a imagem fica melhor ou é só um mito?",
-  "Mundo: Vencedor das eleições na Espanha diz que extrema direita participará de transição de poder",
-  "Tecnologia: Ataques hackers expõem dados de mais de 575 mil passageiros de companhias aéreas na Europa",
-  "Mundo: Rússia anuncia cessar-fogo de Natal e de Ano Novo na guerra da Ucrânia",
-  "Tecnologia: Autoridade de Energia Atômica britânica sofre ataque cibernético",
-  "Mundo: Líderes começam a chegar para cúpula do G20"
+  "Tecnologia: Site e app da Latam ficam fora do ar e geram reclamações nas redes; voos são cancelados",
+  "Mundo: Explosão deixa mais de 50 feridos em festa em povoado na Colômbia",
+  "Tecnologia: Empresa de IA falida põe à venda chats privados de milhões de usuários",
+  "Mundo: Índia e EUA fecham acordo comercial com meta de US$ 500 bilhões até 2030",
+  "Tecnologia: Você fala, a IA faz: OpenAI lança ferramenta que controla o computador por voz e promete ser 26 vezes mais rápida que o ChatGPT",
+  "Mundo: Premiê alemão de extrema-direita anuncia criação de escritório de 'remigração'",
+  "Tecnologia: Circle, dona da criptomoeda USDC, pede licença ao Banco Central para atuar no Brasil",
+  "Mundo: Como Lula negocia com vizinhos de Trump para 'driblar' efeitos do tarifaço dos EUA",
+  "Tecnologia: Google lança assistente de IA que avisa sobre e-mails urgentes, organiza a agenda e executa tarefas em segundo plano",
+  "Mundo: Rússia rebate críticas de europeus no G20 e diz que 'postura não colabora' para paz na Ucrânia"
  ],
  "jogos": {
   "proximo": {
@@ -28,7 +28,7 @@
    "siglaFora": "MIR",
    "emCasa": true,
    "campeonato": "Paulistão",
-   "local": "",
+   "local": "Estádio Cícero Pompeu de Toledo",
    "placar": null,
    "estado": "pre"
   },

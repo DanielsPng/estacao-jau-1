@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-16T16:56:54.407Z",
+ "atualizado": "2026-12-16T23:23:37.155Z",
  "clima": {
-  "temp": 26,
-  "max": 27,
+  "temp": 22,
+  "max": 29,
   "min": 22,
   "cond": "chuva",
   "texto": "Chuva"
  },
  "noticias": [
+  "Tecnologia: Muse, agente de IA da Meta, ganha voz em português no Brasil",
+  "Mundo: Avião que despencou do céu na Flórida desviou rota para evitar mau tempo, mas voou direto para região de turbulência, diz relatório",
+  "Tecnologia: Prêmio Jovem Cientista reconhece pesquisas que usam IA em prol da sociedade; conheça os projetos",
+  "Mundo: Como a Argentina de Milei foi do 'crescimento sem emprego' à recessão sem emprego",
+  "Tecnologia: Câmara aprova urgência de projeto que cria regras para uso de inteligência artificial no Brasil",
+  "Mundo: Israel aprova expansão de assentamentos na Cisjordânia, considerados ilegais pela comunidade internacional",
+  "Tecnologia: Google pagará acordo de US$ 1 bilhão e escolas dos EUA poderão fazer buscas sem modo de IA",
+  "Mundo: Congresso da Argentina aprova suspensão das eleições primárias em vitória para Milei",
   "Tecnologia: Governo sanciona taxação sobre big techs: entenda o que pode mudar para usuários e consumidores",
-  "Mundo: Em despedida, secretário-geral da ONU fala em 'década de extremos' e faz apelo pela paz",
-  "Tecnologia: Governo sanciona lei que taxa big techs, aumenta imposto sobre bancos e acaba com isenção de investimentos",
-  "Mundo: Reino Unido anuncia taxa de 150 libras por ano a todas as famílias para financiar a BBC",
-  "Tecnologia: CEO da Nvidia admite outros casos com estrangeiras, diz agência",
-  "Mundo: Harry e Meghan divulgam foto de Natal com os filhos após voltarem a morar na Inglaterra",
-  "Tecnologia: Celular intermediário novo ou topo de linha da geração passada? Veja o que vale mais a pena e conheça opções",
-  "Mundo: Primeira-ministra italiana entrega desenho da filha, fã de K-pop, a líderes da Coreia do Sul e do Japão no G20",
-  "Tecnologia: Está falando com uma pessoa ou com um robô? Marco da IA prevê identificação obrigatória de interações automatizadas",
-  "Mundo: Dois soldados de paz da ONU morrem em ataque a posto na Síria; Israel alega engano"
+  "Mundo: Homem que planejou cortar cabeça do rei Charles III é condenado a 20 anos de prisão no Reino Unido"
  ],
  "jogos": {
   "proximo": {

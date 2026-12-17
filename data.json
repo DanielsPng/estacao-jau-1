@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-17T03:27:30.232Z",
+ "atualizado": "2026-12-17T10:26:50.608Z",
  "clima": {
   "temp": 22,
   "max": 29,
-  "min": 22,
-  "cond": "nuvens",
-  "texto": "Nublado"
+  "min": 21,
+  "cond": "chuva",
+  "texto": "Chuva"
  },
  "noticias": [
   "Tecnologia: Justiça dos EUA autoriza venda da Character.AI por US$ 25 mi; chats privados entram em disputa e Brasil é um dos maiores mercados",
-  "Mundo: Avião que despencou do céu na Flórida desviou rota para evitar mau tempo, mas voou direto para região de turbulência, diz relatório",
+  "Mundo: Kremlin acusa Europa de travar 'guerra híbrida' contra a Rússia",
   "Tecnologia: Muse, agente de IA da Meta, ganha voz em português no Brasil",
-  "Mundo: Como a Argentina de Milei foi do 'crescimento sem emprego' à recessão sem emprego",
+  "Mundo: Senado das Filipinas aprova impeachment da vice-presidente Sara Duterte",
   "Tecnologia: Prêmio Jovem Cientista reconhece pesquisas que usam IA em prol da sociedade; conheça os projetos",
-  "Mundo: Israel aprova expansão de assentamentos na Cisjordânia, considerados ilegais pela comunidade internacional",
+  "Mundo: Sobe para 33 o número de mortes em explosão em mina de carvão na Índia",
   "Tecnologia: Câmara aprova urgência de projeto que cria regras para uso de inteligência artificial no Brasil",
-  "Mundo: Congresso da Argentina aprova suspensão das eleições primárias em vitória para Milei",
+  "Mundo: Trump veta projeto que obriga governo a divulgar nova leva de documentos do caso Epstein",
   "Tecnologia: Google pagará acordo de US$ 1 bilhão e escolas dos EUA poderão fazer buscas sem modo de IA",
-  "Mundo: Homem que planejou cortar cabeça do rei Charles III é condenado a 20 anos de prisão no Reino Unido"
+  "Mundo: Sangue de São Januário não se liquefaz em celebração católica; fiéis acreditam em mau presságio"
  ],
  "jogos": {
   "proximo": {

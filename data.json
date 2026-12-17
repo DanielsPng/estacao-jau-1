@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-17T10:26:50.608Z",
+ "atualizado": "2026-12-17T16:52:09.852Z",
  "clima": {
-  "temp": 22,
+  "temp": 29,
   "max": 29,
   "min": 21,
-  "cond": "chuva",
-  "texto": "Chuva"
+  "cond": "nuvens",
+  "texto": "Nublado"
  },
  "noticias": [
+  "Tecnologia: Itália aprova lei que proíbe acesso de menores de 13 anos às redes sociais",
+  "Mundo: Romênia acusa Rússia de tentar recrutar sabotadores para ataque híbrido contra base aérea da Otan",
+  "Tecnologia: Google lança Gemini Titanium, IA de cibersegurança que identificou mais de 100 falhas em 48 horas",
+  "Mundo: Maduro comparece a tribunal nos EUA para defender imunidade contra acusações de tráfico e tortura",
+  "Tecnologia: TikTok é multado em € 1,91 bilhão na União Europeia por recursos 'viciantes'",
+  "Mundo: Mais imigrantes deixam os EUA do que entram no país pela primeira vez em quase 100 anos",
+  "Tecnologia: Facebook e Instagram lançam funções para limitar tempo de uso de adolescentes após acordo judicial nos EUA",
+  "Mundo: Caso Epstein: mais de 200 deputados republicanos votaram para derrubar veto de Trump",
   "Tecnologia: Justiça dos EUA autoriza venda da Character.AI por US$ 25 mi; chats privados entram em disputa e Brasil é um dos maiores mercados",
-  "Mundo: Kremlin acusa Europa de travar 'guerra híbrida' contra a Rússia",
-  "Tecnologia: Muse, agente de IA da Meta, ganha voz em português no Brasil",
-  "Mundo: Senado das Filipinas aprova impeachment da vice-presidente Sara Duterte",
-  "Tecnologia: Prêmio Jovem Cientista reconhece pesquisas que usam IA em prol da sociedade; conheça os projetos",
-  "Mundo: Sobe para 33 o número de mortes em explosão em mina de carvão na Índia",
-  "Tecnologia: Câmara aprova urgência de projeto que cria regras para uso de inteligência artificial no Brasil",
-  "Mundo: Trump veta projeto que obriga governo a divulgar nova leva de documentos do caso Epstein",
-  "Tecnologia: Google pagará acordo de US$ 1 bilhão e escolas dos EUA poderão fazer buscas sem modo de IA",
-  "Mundo: Sangue de São Januário não se liquefaz em celebração católica; fiéis acreditam em mau presságio"
+  "Mundo: Caso Epstein: Câmara dos EUA derruba veto presidencial pela primeira vez no 2º mandato de Trump"
  ],
  "jogos": {
   "proximo": {

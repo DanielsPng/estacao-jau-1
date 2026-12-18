@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-17T21:01:22.267Z",
+ "atualizado": "2026-12-18T00:55:43.504Z",
  "clima": {
-  "temp": 25,
+  "temp": 23,
   "max": 29,
   "min": 21,
   "cond": "nuvens",
   "texto": "Nublado"
  },
  "noticias": [
+  "Tecnologia: Mark Zuckerberg e Priscilla Chan têm quarto filho; bebê se chama Leo",
+  "Mundo: Justiça argentina flexibiliza visitas e retira tornozeleira da ex-presidente Cristina Kirchner",
   "Tecnologia: Musk e SpaceX são processados após Grok supostamente orientar homem endividado a cometer suicídio",
-  "Mundo: Trump diz que chapa com Vance e Rubio para eleição presidencial de 2028 seria 'ótima'",
+  "Mundo: É #FAKE que vídeo de protesto em Cuba foi gravado após Trump pressionar líderes de Cuba a saírem da ilha; cena ocorreu em 2021",
   "Tecnologia: Inteligência artificial na matemática é eleita o maior avanço científico de 2026 pela revista Science",
-  "Mundo: Trump minimiza derrota no Congresso sobre caso Epstein e diz que republicanos tiveram medo de apoiar veto: 'Não tenho nada a esconder'",
+  "Mundo: Após queda de Orbán, Hungria é escolhida país do ano pela The Economist",
   "Tecnologia: Itália aprova lei que proíbe acesso de menores de 13 anos às redes sociais",
-  "Mundo: Congresso dos EUA derruba veto de Trump e abre caminho para divulgação de mais documentos do caso Epstein",
+  "Mundo: Cuba denuncia aumento de voos de reconhecimento dos EUA ao redor da ilha neste ano",
   "Tecnologia: Google lança Gemini Titanium, IA de cibersegurança que identificou mais de 100 falhas em 48 horas",
-  "Mundo: Deputado argentino veterano da guerra das Malvinas rasga bandeira britânica",
-  "Tecnologia: TikTok é multado em € 1,91 bilhão na União Europeia por recursos 'viciantes'",
-  "Mundo: Romênia acusa Rússia de planejar sabotagem contra base aérea da Otan"
+  "Mundo: Trump diz que chapa com Vance e Rubio para eleição presidencial de 2028 seria 'ótima'"
  ],
  "jogos": {
   "proximo": {

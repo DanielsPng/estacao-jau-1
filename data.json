@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-18T13:13:50.189Z",
+ "atualizado": "2026-12-18T18:18:39.584Z",
  "clima": {
-  "temp": 28,
+  "temp": 26,
   "max": 29,
-  "min": 22,
-  "cond": "chuva",
-  "texto": "Chuva"
+  "min": 21,
+  "cond": "nuvens",
+  "texto": "Nublado"
  },
  "noticias": [
   "Tecnologia: Elizabeth Holmes pede anulação da condenação por fraude nos EUA",
-  "Mundo: Terremoto de magnitude 7,2 atinge costa do Japão e gera alerta de tsunami",
+  "Mundo: Exército dos EUA traça plano para operação militar em Cuba, diz TV; Havana diz ter reforçado defesas",
   "Tecnologia: O 'anjo da guarda' da bagagem: como os rastreadores podem salvar (ou não) sua viagem de fim de ano",
-  "Mundo: Análise: oposição a Trump após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
+  "Mundo: Luigi Mangione chega a tribunal em NY para ouvir sentença; juíza pode condená-lo à prisão perpétua",
   "Tecnologia: iPhone Duo: tela fosca e visual de mini tablet acertam, mas software não está no nível do preço cobrado",
-  "Mundo: Coreia do Norte acusa Japão de se tornar 'Estado de guerra' por mudança de doutrina militar",
+  "Mundo: Parlamento da Alemanha abre caminho para banimento da AfD, e extrema direita protesta: 'Ataque à democracia'",
   "Tecnologia: Mark Zuckerberg e Priscilla Chan têm quarto filho; bebê se chama Leo",
-  "Mundo: Japão diz que vai se preparar para 'conflito prolongado'; China e Coreia do Norte protestam",
+  "Mundo: Terremoto de magnitude 7,2 atinge costa do Japão",
   "Tecnologia: Musk e SpaceX são processados após Grok supostamente orientar homem endividado a cometer suicídio",
-  "Mundo: Deslizamento de terra nos Andes peruanos deixa 19 mortos"
+  "Mundo: Análise: oposição a Trump após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso"
  ],
  "jogos": {
   "proximo": {

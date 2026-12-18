@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-18T18:18:39.584Z",
+ "atualizado": "2026-12-18T22:20:15.859Z",
  "clima": {
-  "temp": 26,
+  "temp": 23,
   "max": 29,
-  "min": 21,
+  "min": 22,
   "cond": "nuvens",
   "texto": "Nublado"
  },
  "noticias": [
+  "Tecnologia: Demora na regulamentação do Redata ameaça US$ 15 bilhões em investimentos em data centers no Brasil",
+  "Mundo: Luigi Mangione é condenado a mais de 35 anos de prisão por assassinato de CEO",
+  "Tecnologia: EUA colocam unidade da Megaspeed, pivô de escândalo da Nvidia, em lista de restrições",
+  "Mundo: Sobe para 21 o número de mortos em deslizamento nos Andes peruanos",
   "Tecnologia: Elizabeth Holmes pede anulação da condenação por fraude nos EUA",
-  "Mundo: Exército dos EUA traça plano para operação militar em Cuba, diz TV; Havana diz ter reforçado defesas",
+  "Mundo: Presidente da Colômbia discursa em cabine à prova de balas após relatar tentativa de atentado",
   "Tecnologia: O 'anjo da guarda' da bagagem: como os rastreadores podem salvar (ou não) sua viagem de fim de ano",
-  "Mundo: Luigi Mangione chega a tribunal em NY para ouvir sentença; juíza pode condená-lo à prisão perpétua",
+  "Mundo: EUA colocam unidade da Megaspeed, pivô de escândalo da Nvidia, em lista de restrições",
   "Tecnologia: iPhone Duo: tela fosca e visual de mini tablet acertam, mas software não está no nível do preço cobrado",
-  "Mundo: Parlamento da Alemanha abre caminho para banimento da AfD, e extrema direita protesta: 'Ataque à democracia'",
-  "Tecnologia: Mark Zuckerberg e Priscilla Chan têm quarto filho; bebê se chama Leo",
-  "Mundo: Terremoto de magnitude 7,2 atinge costa do Japão",
-  "Tecnologia: Musk e SpaceX são processados após Grok supostamente orientar homem endividado a cometer suicídio",
-  "Mundo: Análise: oposição a Trump após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso"
+  "Mundo: Exército dos EUA traça plano para operação militar em Cuba, diz TV; Havana diz ter reforçado defesas"
  ],
  "jogos": {
   "proximo": {

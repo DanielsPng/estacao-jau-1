@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-18T00:55:43.504Z",
+ "atualizado": "2026-12-18T06:24:37.207Z",
  "clima": {
-  "temp": 23,
+  "temp": 22,
   "max": 29,
   "min": 21,
   "cond": "nuvens",
   "texto": "Nublado"
  },
  "noticias": [
+  "Tecnologia: iPhone Duo: tela fosca e visual de mini tablet acertam, mas software não está no nível do preço cobrado",
+  "Mundo: O que é a Câmara dos Lordes do Reino Unido? Primeiro-ministro quer senadores eleitos no lugar",
   "Tecnologia: Mark Zuckerberg e Priscilla Chan têm quarto filho; bebê se chama Leo",
-  "Mundo: Justiça argentina flexibiliza visitas e retira tornozeleira da ex-presidente Cristina Kirchner",
+  "Mundo: Apoiadores de Luigi Mangione acampam em frente a tribunal de NY na véspera da leitura da sentença; juíza pode condená-lo à prisão perpétua",
   "Tecnologia: Musk e SpaceX são processados após Grok supostamente orientar homem endividado a cometer suicídio",
-  "Mundo: É #FAKE que vídeo de protesto em Cuba foi gravado após Trump pressionar líderes de Cuba a saírem da ilha; cena ocorreu em 2021",
+  "Mundo: Chef brutalmente espancado e morto por jovens no metrô de NY será enterrado nesta sexta",
   "Tecnologia: Inteligência artificial na matemática é eleita o maior avanço científico de 2026 pela revista Science",
-  "Mundo: Após queda de Orbán, Hungria é escolhida país do ano pela The Economist",
+  "Mundo: Justiça argentina flexibiliza visitas e retira tornozeleira da ex-presidente Cristina Kirchner",
   "Tecnologia: Itália aprova lei que proíbe acesso de menores de 13 anos às redes sociais",
-  "Mundo: Cuba denuncia aumento de voos de reconhecimento dos EUA ao redor da ilha neste ano",
-  "Tecnologia: Google lança Gemini Titanium, IA de cibersegurança que identificou mais de 100 falhas em 48 horas",
-  "Mundo: Trump diz que chapa com Vance e Rubio para eleição presidencial de 2028 seria 'ótima'"
+  "Mundo: É #FAKE que vídeo de protesto em Cuba foi gravado após Trump pressionar líderes de Cuba a saírem da ilha; cena ocorreu em 2021"
  ],
  "jogos": {
   "proximo": {

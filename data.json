@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-18T06:24:37.207Z",
+ "atualizado": "2026-12-18T13:13:50.189Z",
  "clima": {
-  "temp": 22,
+  "temp": 28,
   "max": 29,
-  "min": 21,
-  "cond": "nuvens",
-  "texto": "Nublado"
+  "min": 22,
+  "cond": "chuva",
+  "texto": "Chuva"
  },
  "noticias": [
+  "Tecnologia: Elizabeth Holmes pede anulação da condenação por fraude nos EUA",
+  "Mundo: Terremoto de magnitude 7,2 atinge costa do Japão e gera alerta de tsunami",
+  "Tecnologia: O 'anjo da guarda' da bagagem: como os rastreadores podem salvar (ou não) sua viagem de fim de ano",
+  "Mundo: Análise: oposição a Trump após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
   "Tecnologia: iPhone Duo: tela fosca e visual de mini tablet acertam, mas software não está no nível do preço cobrado",
-  "Mundo: O que é a Câmara dos Lordes do Reino Unido? Primeiro-ministro quer senadores eleitos no lugar",
+  "Mundo: Coreia do Norte acusa Japão de se tornar 'Estado de guerra' por mudança de doutrina militar",
   "Tecnologia: Mark Zuckerberg e Priscilla Chan têm quarto filho; bebê se chama Leo",
-  "Mundo: Apoiadores de Luigi Mangione acampam em frente a tribunal de NY na véspera da leitura da sentença; juíza pode condená-lo à prisão perpétua",
+  "Mundo: Japão diz que vai se preparar para 'conflito prolongado'; China e Coreia do Norte protestam",
   "Tecnologia: Musk e SpaceX são processados após Grok supostamente orientar homem endividado a cometer suicídio",
-  "Mundo: Chef brutalmente espancado e morto por jovens no metrô de NY será enterrado nesta sexta",
-  "Tecnologia: Inteligência artificial na matemática é eleita o maior avanço científico de 2026 pela revista Science",
-  "Mundo: Justiça argentina flexibiliza visitas e retira tornozeleira da ex-presidente Cristina Kirchner",
-  "Tecnologia: Itália aprova lei que proíbe acesso de menores de 13 anos às redes sociais",
-  "Mundo: É #FAKE que vídeo de protesto em Cuba foi gravado após Trump pressionar líderes de Cuba a saírem da ilha; cena ocorreu em 2021"
+  "Mundo: Deslizamento de terra nos Andes peruanos deixa 19 mortos"
  ],
  "jogos": {
   "proximo": {

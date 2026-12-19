@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-19T18:15:35.492Z",
+ "atualizado": "2026-12-19T21:36:47.066Z",
  "clima": {
-  "temp": 24,
-  "max": 29,
+  "temp": 23,
+  "max": 30,
   "min": 21,
   "cond": "nuvens",
   "texto": "Nublado"
  },
  "noticias": [
   "Tecnologia: Como ferramenta de IA está turbinando ataques hackers: 'Caos na cibersegurança chegou'",
-  "Mundo: 'Um menino narcisista e mimado': o desabafo da viúva de executivo morto por Luigi Mangione durante julgamento",
+  "Mundo: Aos 194 anos, tartaruga mais velha do mundo entra para a galeria de ícones do Guinness",
   "Tecnologia: O que é a singularidade da IA e quando saberemos que as máquinas superarão os humanos?",
-  "Mundo: Governo francês mobiliza 70 mil policiais para proibir protestos contra aumento do custo de vida",
+  "Mundo: Polícia prende 662 pessoas em protestos contra custo de vida na França",
   "Tecnologia: Como proteger seus dados pessoais ao comprar uma viagem de férias pela internet",
-  "Mundo: Dever conjugal: França determina na lei que sexo não é uma obrigação no casamento",
+  "Mundo: Inteligência dos EUA aponta Rússia como responsável por explosões em fábrica na Sérvia, diz NYT",
   "Tecnologia: Seu chefe pode ler suas conversas com o ChatGPT? Entenda os limites do monitoramento",
-  "Mundo: Muito além da AfD na Alemanha: onde a ultradireita avança na Europa",
+  "Mundo: 'Um menino narcisista e mimado': o desabafo da viúva de executivo morto por Luigi Mangione durante julgamento",
   "Tecnologia: Demora na regulamentação do Redata ameaça US$ 15 bilhões em investimentos em data centers no Brasil",
-  "Mundo: Resíduos da indústria de tequila poluem rios e matam peixes no México"
+  "Mundo: Governo francês mobiliza 70 mil policiais para proibir protestos contra aumento do custo de vida"
  ],
  "jogos": {
   "proximo": {

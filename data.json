@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-19T01:33:06.286Z",
+ "atualizado": "2026-12-19T07:39:22.962Z",
  "clima": {
-  "temp": 23,
+  "temp": 22,
   "max": 29,
-  "min": 22,
+  "min": 21,
   "cond": "nuvens",
   "texto": "Nublado"
  },
  "noticias": [
+  "Tecnologia: Seu chefe pode ler suas conversas com o ChatGPT? Entenda os limites do monitoramento",
+  "Mundo: Gato surdo entra para o Guinness com miado mais alto do mundo; VÍDEO",
   "Tecnologia: Demora na regulamentação do Redata ameaça US$ 15 bilhões em investimentos em data centers no Brasil",
-  "Mundo: Em cenário inédito, ONU deve nomear governo interino após impasse sobre secretário-geral",
+  "Mundo: Militar dos EUA é condenado por lucrar R$ 2,2 milhões com apostas sobre captura de Maduro",
   "Tecnologia: EUA colocam unidade da Megaspeed, pivô de escândalo da Nvidia, em lista de restrições",
-  "Mundo: Trump diz que vai se reunir com Kim Jong-un, da Coreia do Norte, em 2027",
+  "Mundo: Em cenário inédito, ONU deve nomear governo interino após impasse sobre secretário-geral",
   "Tecnologia: Elizabeth Holmes pede anulação da condenação por fraude nos EUA",
-  "Mundo: Luigi Mangione é condenado a mais de 35 anos de prisão por assassinato de CEO",
+  "Mundo: Trump diz que vai se reunir com Kim Jong-un, da Coreia do Norte, em 2027",
   "Tecnologia: O 'anjo da guarda' da bagagem: como os rastreadores podem salvar (ou não) sua viagem de fim de ano",
-  "Mundo: Sobe para 21 o número de mortos em deslizamento nos Andes peruanos",
-  "Tecnologia: iPhone Duo: tela fosca e visual de mini tablet acertam, mas software não está no nível do preço cobrado",
-  "Mundo: Presidente da Colômbia discursa em cabine à prova de balas após relatar tentativa de atentado"
+  "Mundo: Luigi Mangione é condenado a mais de 35 anos de prisão por assassinato de CEO"
  ],
  "jogos": {
   "proximo": {

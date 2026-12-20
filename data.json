@@ -1,13 +1,15 @@
 {
- "atualizado": "2026-12-20T00:37:55.447Z",
+ "atualizado": "2026-12-20T05:59:27.727Z",
  "clima": {
-  "temp": 23,
+  "temp": 21,
   "max": 30,
   "min": 21,
   "cond": "nuvens",
   "texto": "Nublado"
  },
  "noticias": [
+  "Tecnologia: O que fazer se seus dados vazaram em ataque hacker a empresas online",
+  "Mundo: Cuba promete 'inferno na Terra' em caso de invasão dos EUA após ameaças de Trump",
   "Tecnologia: Como ferramenta de IA está turbinando ataques hackers: 'Caos na cibersegurança chegou'",
   "Mundo: Aos 194 anos, tartaruga mais velha do mundo entra para a galeria de ícones do Guinness",
   "Tecnologia: O que é a singularidade da IA e quando saberemos que as máquinas superarão os humanos?",
@@ -15,9 +17,7 @@
   "Tecnologia: Como proteger seus dados pessoais ao comprar uma viagem de férias pela internet",
   "Mundo: Inteligência dos EUA aponta Rússia como responsável por explosões em fábrica na Sérvia, diz NYT",
   "Tecnologia: Seu chefe pode ler suas conversas com o ChatGPT? Entenda os limites do monitoramento",
-  "Mundo: 'Um menino narcisista e mimado': o desabafo da viúva de executivo morto por Luigi Mangione durante julgamento",
-  "Tecnologia: Demora na regulamentação do Redata ameaça US$ 15 bilhões em investimentos em data centers no Brasil",
-  "Mundo: Governo francês mobiliza 70 mil policiais para proibir protestos contra aumento do custo de vida"
+  "Mundo: 'Um menino narcisista e mimado': o desabafo da viúva de executivo morto por Luigi Mangione durante julgamento"
  ],
  "jogos": {
   "proximo": {

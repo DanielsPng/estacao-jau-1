@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-20T05:59:27.727Z",
+ "atualizado": "2026-12-20T11:58:43.066Z",
  "clima": {
-  "temp": 21,
-  "max": 30,
+  "temp": 26,
+  "max": 29,
   "min": 21,
   "cond": "nuvens",
   "texto": "Nublado"
  },
  "noticias": [
   "Tecnologia: O que fazer se seus dados vazaram em ataque hacker a empresas online",
-  "Mundo: Cuba promete 'inferno na Terra' em caso de invasão dos EUA após ameaças de Trump",
+  "Mundo: Irã proíbe vendas de 'GTA VI' por conteúdo de violência e nudez",
   "Tecnologia: Como ferramenta de IA está turbinando ataques hackers: 'Caos na cibersegurança chegou'",
-  "Mundo: Aos 194 anos, tartaruga mais velha do mundo entra para a galeria de ícones do Guinness",
+  "Mundo: Confrontos durante protesto contra novo governo de Israel deixam 29 policiais feridos",
   "Tecnologia: O que é a singularidade da IA e quando saberemos que as máquinas superarão os humanos?",
-  "Mundo: Polícia prende 662 pessoas em protestos contra custo de vida na França",
+  "Mundo: A estratégia de pressão máxima de Trump contra Cuba (e por que é diferente do que fez com a Venezuela)",
   "Tecnologia: Como proteger seus dados pessoais ao comprar uma viagem de férias pela internet",
-  "Mundo: Inteligência dos EUA aponta Rússia como responsável por explosões em fábrica na Sérvia, diz NYT",
+  "Mundo: Cuba promete 'inferno na Terra' em caso de invasão dos EUA após ameaças de Trump",
   "Tecnologia: Seu chefe pode ler suas conversas com o ChatGPT? Entenda os limites do monitoramento",
-  "Mundo: 'Um menino narcisista e mimado': o desabafo da viúva de executivo morto por Luigi Mangione durante julgamento"
+  "Mundo: Aos 194 anos, tartaruga mais velha do mundo entra para a galeria de ícones do Guinness"
  ],
  "jogos": {
   "proximo": {

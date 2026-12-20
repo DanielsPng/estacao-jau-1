@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-20T17:11:43.250Z",
+ "atualizado": "2026-12-20T20:39:02.151Z",
  "clima": {
-  "temp": 29,
-  "max": 29,
+  "temp": 25,
+  "max": 31,
   "min": 21,
   "cond": "chuva",
-  "texto": "Chuva"
+  "texto": "Tempestade"
  },
  "noticias": [
+  "Tecnologia: Senado dos EUA aprova mais restrições à exportação de chips após escândalo da Nvidia",
+  "Mundo: Senado dos EUA aprova mais restrições à exportação de chips após escândalo da Nvidia",
   "Tecnologia: A tecnologia que permite ver através das paredes (usando apenas um roteador wi-fi)",
-  "Mundo: Quem ganha mais com a 'diplomacia dos pandas', a China ou os animais?",
+  "Mundo: Papa Leão XIV faz apelo pela paz e pela reconciliação às vésperas do Natal",
   "Tecnologia: O que fazer se seus dados vazaram em ataque hacker a empresas online",
-  "Mundo: Dez anos após tragédia, polícia prende suspeito de planejar novo ataque a feira de Natal em Berlim",
+  "Mundo: Elizabeth Holmes tenta anular condenação por fraude da Theranos; entenda o caso",
   "Tecnologia: Como ferramenta de IA está turbinando ataques hackers: 'Caos na cibersegurança chegou'",
-  "Mundo: 'Não gosto de lambeção', diz Lula ao explicar por que não se levantou para Trump",
+  "Mundo: 'Cinderela da vida real': a menina pobre do País de Gales que se tornou princesa nórdica",
   "Tecnologia: O que é a singularidade da IA e quando saberemos que as máquinas superarão os humanos?",
-  "Mundo: Poodles vencem adversários e dominam palco em show natalino de talentos em Hong Kong",
-  "Tecnologia: Como proteger seus dados pessoais ao comprar uma viagem de férias pela internet",
-  "Mundo: Ucrânia ataca ponte da Crimeia de novo, diz autoridade russa"
+  "Mundo: Quem ganha mais com a 'diplomacia dos pandas', a China ou os animais?"
  ],
  "jogos": {
   "proximo": {

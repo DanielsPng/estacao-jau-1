@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-20T11:58:43.066Z",
+ "atualizado": "2026-12-20T17:11:43.250Z",
  "clima": {
-  "temp": 26,
+  "temp": 29,
   "max": 29,
   "min": 21,
-  "cond": "nuvens",
-  "texto": "Nublado"
+  "cond": "chuva",
+  "texto": "Chuva"
  },
  "noticias": [
+  "Tecnologia: A tecnologia que permite ver através das paredes (usando apenas um roteador wi-fi)",
+  "Mundo: Quem ganha mais com a 'diplomacia dos pandas', a China ou os animais?",
   "Tecnologia: O que fazer se seus dados vazaram em ataque hacker a empresas online",
-  "Mundo: Irã proíbe vendas de 'GTA VI' por conteúdo de violência e nudez",
+  "Mundo: Dez anos após tragédia, polícia prende suspeito de planejar novo ataque a feira de Natal em Berlim",
   "Tecnologia: Como ferramenta de IA está turbinando ataques hackers: 'Caos na cibersegurança chegou'",
-  "Mundo: Confrontos durante protesto contra novo governo de Israel deixam 29 policiais feridos",
+  "Mundo: 'Não gosto de lambeção', diz Lula ao explicar por que não se levantou para Trump",
   "Tecnologia: O que é a singularidade da IA e quando saberemos que as máquinas superarão os humanos?",
-  "Mundo: A estratégia de pressão máxima de Trump contra Cuba (e por que é diferente do que fez com a Venezuela)",
+  "Mundo: Poodles vencem adversários e dominam palco em show natalino de talentos em Hong Kong",
   "Tecnologia: Como proteger seus dados pessoais ao comprar uma viagem de férias pela internet",
-  "Mundo: Cuba promete 'inferno na Terra' em caso de invasão dos EUA após ameaças de Trump",
-  "Tecnologia: Seu chefe pode ler suas conversas com o ChatGPT? Entenda os limites do monitoramento",
-  "Mundo: Aos 194 anos, tartaruga mais velha do mundo entra para a galeria de ícones do Guinness"
+  "Mundo: Ucrânia ataca ponte da Crimeia de novo, diz autoridade russa"
  ],
  "jogos": {
   "proximo": {

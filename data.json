@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-21T06:06:34.021Z",
+ "atualizado": "2026-12-21T15:59:37.156Z",
  "clima": {
-  "temp": 24,
+  "temp": 31,
   "max": 32,
-  "min": 23,
+  "min": 22,
   "cond": "sol",
-  "texto": "Céu limpo"
+  "texto": "Poucas nuvens"
  },
  "noticias": [
+  "Tecnologia: Acionistas da Nvidia cobram mudanças no conselho e explicações sobre influência política",
+  "Mundo: Macron celebra aniversário com militares no Líbano em meio a tensões com Hezbollah",
+  "Tecnologia: Nove pessoas são indiciadas por ataque hacker milionário a banco francês",
+  "Mundo: Impasse na escolha do novo secretário-geral expõe a paralisia da ONU",
   "Tecnologia: OpenAI interrompe experimento após agentes de IA organizarem casamento coletivo",
-  "Mundo: O mistério dos esqueletos de mais de 600 anos achados na Torre de Londres",
+  "Mundo: Famílias mais ricas do mundo em 2026 concentram mais de R$ 14 trilhões; veja ranking",
   "Tecnologia: Senado dos EUA aprova mais restrições à exportação de chips após escândalo da Nvidia",
-  "Mundo: Como o estudante sul-coreano que virou referência em provas e foi alvo de suspeitas de fraude com IA acabou encontrado morto",
+  "Mundo: Familiares alemães de Trump foram membros do partido nazista",
   "Tecnologia: A tecnologia que permite ver através das paredes (usando apenas um roteador wi-fi)",
-  "Mundo: Por que Jesus 'deu certo' e tantos outros aclamados messias de seu tempo ficaram pelo caminho",
-  "Tecnologia: O que fazer se seus dados vazaram em ataque hacker a empresas online",
-  "Mundo: SpaceX cancela lançamento da Starship após vazamento de combustível",
-  "Tecnologia: Como ferramenta de IA está turbinando ataques hackers: 'Caos na cibersegurança chegou'",
-  "Mundo: Senado dos EUA aprova mais restrições à exportação de chips após escândalo da Nvidia"
+  "Mundo: Papa Leão XIV cobra ação firme do Vaticano contra abusos sexuais na Igreja"
  ],
  "jogos": {
   "proximo": {

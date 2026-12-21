@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-20T20:39:02.151Z",
+ "atualizado": "2026-12-21T00:18:30.078Z",
  "clima": {
-  "temp": 25,
+  "temp": 23,
   "max": 31,
   "min": 21,
-  "cond": "chuva",
-  "texto": "Tempestade"
+  "cond": "nuvens",
+  "texto": "Nublado"
  },
  "noticias": [
   "Tecnologia: Senado dos EUA aprova mais restrições à exportação de chips após escândalo da Nvidia",
-  "Mundo: Senado dos EUA aprova mais restrições à exportação de chips após escândalo da Nvidia",
+  "Mundo: O mistério dos esqueletos de mais de 600 anos achados na Torre de Londres",
   "Tecnologia: A tecnologia que permite ver através das paredes (usando apenas um roteador wi-fi)",
-  "Mundo: Papa Leão XIV faz apelo pela paz e pela reconciliação às vésperas do Natal",
+  "Mundo: Como o estudante sul-coreano que virou referência em provas e foi alvo de suspeitas de fraude com IA acabou encontrado morto",
   "Tecnologia: O que fazer se seus dados vazaram em ataque hacker a empresas online",
-  "Mundo: Elizabeth Holmes tenta anular condenação por fraude da Theranos; entenda o caso",
+  "Mundo: Por que Jesus 'deu certo' e tantos outros aclamados messias de seu tempo ficaram pelo caminho",
   "Tecnologia: Como ferramenta de IA está turbinando ataques hackers: 'Caos na cibersegurança chegou'",
-  "Mundo: 'Cinderela da vida real': a menina pobre do País de Gales que se tornou princesa nórdica",
+  "Mundo: SpaceX cancela lançamento da Starship após vazamento de combustível",
   "Tecnologia: O que é a singularidade da IA e quando saberemos que as máquinas superarão os humanos?",
-  "Mundo: Quem ganha mais com a 'diplomacia dos pandas', a China ou os animais?"
+  "Mundo: Senado dos EUA aprova mais restrições à exportação de chips após escândalo da Nvidia"
  ],
  "jogos": {
   "proximo": {

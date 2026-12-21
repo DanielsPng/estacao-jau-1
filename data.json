@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-21T15:59:37.156Z",
+ "atualizado": "2026-12-21T22:57:27.920Z",
  "clima": {
-  "temp": 31,
+  "temp": 27,
   "max": 32,
   "min": 22,
   "cond": "sol",
   "texto": "Poucas nuvens"
  },
  "noticias": [
-  "Tecnologia: Acionistas da Nvidia cobram mudanças no conselho e explicações sobre influência política",
-  "Mundo: Macron celebra aniversário com militares no Líbano em meio a tensões com Hezbollah",
-  "Tecnologia: Nove pessoas são indiciadas por ataque hacker milionário a banco francês",
-  "Mundo: Impasse na escolha do novo secretário-geral expõe a paralisia da ONU",
-  "Tecnologia: OpenAI interrompe experimento após agentes de IA organizarem casamento coletivo",
-  "Mundo: Famílias mais ricas do mundo em 2026 concentram mais de R$ 14 trilhões; veja ranking",
-  "Tecnologia: Senado dos EUA aprova mais restrições à exportação de chips após escândalo da Nvidia",
-  "Mundo: Familiares alemães de Trump foram membros do partido nazista",
-  "Tecnologia: A tecnologia que permite ver através das paredes (usando apenas um roteador wi-fi)",
-  "Mundo: Papa Leão XIV cobra ação firme do Vaticano contra abusos sexuais na Igreja"
+  "Tecnologia: Congresso dos EUA aprova restrições à exportação de chips em meio a temor sobre espionagem da China",
+  "Mundo: SpaceX lança Starship e consegue recuperar propulsor de foguete em teste; nave deve voltar à Terra nesta terça",
+  "Tecnologia: Anthropic, criadora do Claude, lança novos modelos de IA com regras de segurança mais rígidas",
+  "Mundo: Congresso dos EUA aprova restrições à exportação de chips em meio a temor sobre espionagem da China",
+  "Tecnologia: IA da DeepSeek consegue invadir sistemas e roubar dados em menos de 5 minutos, aponta estudo",
+  "Mundo: Burocrata, experiente, esperança para crise: quem é Catherine Pollard, escolhida como secretária-geral interina da ONU",
+  "Tecnologia: Câmara aprova regras para combater prática que reduz a vida útil de aparelhos eletrônicos",
+  "Mundo: Novo primeiro-ministro de Israel discute plano de paz para Gaza antes de viagem aos EUA para encontro com Trump",
+  "Tecnologia: Após falha com agentes de IA, OpenAI anuncia acesso restrito a modelos avançados",
+  "Mundo: Petróleo fecha em alta, com mercado dividido entre excesso de oferta e tensões no Oriente Médio"
  ],
  "jogos": {
   "proximo": {

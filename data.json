@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-22T03:48:13.010Z",
+ "atualizado": "2026-12-22T11:14:19.281Z",
  "clima": {
-  "temp": 24,
+  "temp": 28,
   "max": 33,
-  "min": 23,
+  "min": 24,
   "cond": "sol",
-  "texto": "Céu limpo"
+  "texto": "Poucas nuvens"
  },
  "noticias": [
+  "Tecnologia: Por que Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia",
+  "Mundo: Por que Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia",
+  "Tecnologia: Vai viajar no fim do ano? Veja como proteger seus dados em caso de roubo ou perda do celular",
+  "Mundo: Invasão dos EUA em Cuba seria 'convite ao desastre', diz líder democrata à BBC",
   "Tecnologia: Congresso dos EUA aprova restrições à exportação de chips em meio a temor sobre espionagem da China",
-  "Mundo: EUA anunciam sanções para combater influência chinesa no Caribe e na América Central",
+  "Mundo: China adverte os EUA para que parem de prejudicar seus laços com a América Latina após revogação de vistos",
   "Tecnologia: Anthropic, criadora do Claude, lança novos modelos de IA com regras de segurança mais rígidas",
-  "Mundo: SpaceX lança Starship e consegue recuperar propulsor de foguete em teste; nave deve voltar à Terra nesta terça",
+  "Mundo: Militares dos EUA realizam exercícios perto da Baía de Guantánamo, em Cuba, em meio ao aumento da tensão",
   "Tecnologia: IA da DeepSeek consegue invadir sistemas e roubar dados em menos de 5 minutos, aponta estudo",
-  "Mundo: Congresso dos EUA aprova restrições à exportação de chips em meio a temor sobre espionagem da China",
-  "Tecnologia: Câmara aprova regras para combater prática que reduz a vida útil de aparelhos eletrônicos",
-  "Mundo: Burocrata, experiente, esperança para crise: quem é Catherine Pollard, escolhida como secretária-geral interina da ONU",
-  "Tecnologia: Após falha com agentes de IA, OpenAI anuncia acesso restrito a modelos avançados",
-  "Mundo: Novo primeiro-ministro de Israel discute plano de paz para Gaza antes de viagem aos EUA para encontro com Trump"
+  "Mundo: EUA anunciam sanções para combater influência chinesa no Caribe e na América Central"
  ],
  "jogos": {
   "proximo": {

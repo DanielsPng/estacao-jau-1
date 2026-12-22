@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-22T18:10:03.334Z",
+ "atualizado": "2026-12-22T23:28:23.235Z",
  "clima": {
-  "temp": 29,
-  "max": 32,
-  "min": 24,
+  "temp": 26,
+  "max": 33,
+  "min": 23,
   "cond": "chuva",
   "texto": "Chuva"
  },
  "noticias": [
+  "Tecnologia: X fora do ar? Rede social tem instabilidade nesta terça-feira",
+  "Mundo: Marco Rubio e chanceler brasileiro chegam a acordo envolvendo embaixadores",
   "Tecnologia: Itália intensifica cobrança de impostos sobre gigantes de tecnologia e inclui Spotify, TikTok e Google na mira",
-  "Mundo: Os rejeitados da Berghain: por que é tão difícil entrar na boate mais famosa da Alemanha?",
+  "Mundo: Trump recebe novo premiê de Israel nos EUA: 'Me parece simpático, mas ouvi dizer que é bastante durão'",
   "Tecnologia: Por que Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia",
-  "Mundo: EUA anunciam mais exercícios militares perto de Cuba",
+  "Mundo: Irã acusa EUA de estar por trás da morte de iranianos no Iraque e promete vingança",
   "Tecnologia: Vai viajar no fim do ano? Veja como proteger seus dados em caso de roubo ou perda do celular",
-  "Mundo: Tribunal argentino condena membros da equipe médica de Diego Maradona por homicídio",
+  "Mundo: Starship, da Space X, pousa no Texas em 1ª recuperação completa de um foguete orbital",
   "Tecnologia: Congresso dos EUA aprova restrições à exportação de chips em meio a temor sobre espionagem da China",
-  "Mundo: VÍDEO: Cidade na Ucrânia cobre árvore de Natal com capa anti-drone",
-  "Tecnologia: Anthropic, criadora do Claude, lança novos modelos de IA com regras de segurança mais rígidas",
-  "Mundo: VÍDEO: Militares chineses treinam sem camisa em temperatura negativa na Mongólia"
+  "Mundo: Deslizamento de terra no sul do Peru deixa ao menos 23 mortos"
  ],
  "jogos": {
   "proximo": {

@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-21T22:57:27.920Z",
+ "atualizado": "2026-12-22T03:48:13.010Z",
  "clima": {
-  "temp": 27,
-  "max": 32,
-  "min": 22,
+  "temp": 24,
+  "max": 33,
+  "min": 23,
   "cond": "sol",
-  "texto": "Poucas nuvens"
+  "texto": "Céu limpo"
  },
  "noticias": [
   "Tecnologia: Congresso dos EUA aprova restrições à exportação de chips em meio a temor sobre espionagem da China",
-  "Mundo: SpaceX lança Starship e consegue recuperar propulsor de foguete em teste; nave deve voltar à Terra nesta terça",
+  "Mundo: EUA anunciam sanções para combater influência chinesa no Caribe e na América Central",
   "Tecnologia: Anthropic, criadora do Claude, lança novos modelos de IA com regras de segurança mais rígidas",
-  "Mundo: Congresso dos EUA aprova restrições à exportação de chips em meio a temor sobre espionagem da China",
+  "Mundo: SpaceX lança Starship e consegue recuperar propulsor de foguete em teste; nave deve voltar à Terra nesta terça",
   "Tecnologia: IA da DeepSeek consegue invadir sistemas e roubar dados em menos de 5 minutos, aponta estudo",
-  "Mundo: Burocrata, experiente, esperança para crise: quem é Catherine Pollard, escolhida como secretária-geral interina da ONU",
+  "Mundo: Congresso dos EUA aprova restrições à exportação de chips em meio a temor sobre espionagem da China",
   "Tecnologia: Câmara aprova regras para combater prática que reduz a vida útil de aparelhos eletrônicos",
-  "Mundo: Novo primeiro-ministro de Israel discute plano de paz para Gaza antes de viagem aos EUA para encontro com Trump",
+  "Mundo: Burocrata, experiente, esperança para crise: quem é Catherine Pollard, escolhida como secretária-geral interina da ONU",
   "Tecnologia: Após falha com agentes de IA, OpenAI anuncia acesso restrito a modelos avançados",
-  "Mundo: Petróleo fecha em alta, com mercado dividido entre excesso de oferta e tensões no Oriente Médio"
+  "Mundo: Novo primeiro-ministro de Israel discute plano de paz para Gaza antes de viagem aos EUA para encontro com Trump"
  ],
  "jogos": {
   "proximo": {

@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-23T03:35:49.445Z",
+ "atualizado": "2026-12-23T11:18:07.268Z",
  "clima": {
-  "temp": 26,
+  "temp": 29,
   "max": 34,
-  "min": 24,
-  "cond": "nuvens",
-  "texto": "Nublado"
+  "min": 23,
+  "cond": "sol",
+  "texto": "Poucas nuvens"
  },
  "noticias": [
+  "Tecnologia: Por que Canadá está pedindo à população que guarde dinheiro em espécie?",
+  "Mundo: Trump acena com ruptura histórica na ajuda financeira a Israel e critica Netanyahu",
+  "Tecnologia: OpenAI desativa modelo de IA após ele criar um mundo virtual para um 'casamento'",
+  "Mundo: Por que Canadá está pedindo à população que guarde dinheiro em espécie?",
+  "Tecnologia: IA pode facilitar ataques a bancos e colocar dinheiro de clientes em risco? Entenda",
+  "Mundo: Quênia declara o fim do surto de Ebola após contagem regressiva de 42 dias",
   "Tecnologia: X fora do ar? Rede social tem instabilidade nesta terça-feira",
-  "Mundo: EUA e Brasil chegam a acordo para pôr fim a impasse sobre embaixadores",
+  "Mundo: Trump publica vídeo de Clint Eastwood após morte do ator aos 96 anos",
   "Tecnologia: Itália intensifica cobrança de impostos sobre gigantes de tecnologia e inclui Spotify, TikTok e Google na mira",
-  "Mundo: Trump recebe novo premiê de Israel nos EUA e diz que 'não há plano imediato em relação ao Irã'",
-  "Tecnologia: Por que Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia",
-  "Mundo: Irã acusa EUA de estar por trás da morte de iranianos no Iraque e promete vingança",
-  "Tecnologia: Vai viajar no fim do ano? Veja como proteger seus dados em caso de roubo ou perda do celular",
-  "Mundo: Starship, da Space X, pousa no Texas em 1ª recuperação completa de um foguete orbital",
-  "Tecnologia: Congresso dos EUA aprova restrições à exportação de chips em meio a temor sobre espionagem da China",
-  "Mundo: Deslizamento de terra no sul do Peru deixa ao menos 23 mortos"
+  "Mundo: EUA e Brasil chegam a acordo para pôr fim a impasse sobre embaixadores"
  ],
  "jogos": {
   "proximo": {

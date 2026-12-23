@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-23T18:06:38.137Z",
+ "atualizado": "2026-12-23T23:25:15.150Z",
  "clima": {
-  "temp": 33,
+  "temp": 28,
   "max": 34,
   "min": 23,
   "cond": "sol",
-  "texto": "Poucas nuvens"
+  "texto": "Céu limpo"
  },
  "noticias": [
   "Tecnologia: Trump diz 'vamos ver' sobre lei que restringe chips de IA à China",
-  "Mundo: VÍDEO: Milei imita choro para provocar oposição, e parlamentares deixam sessão na Argentina",
+  "Mundo: EUA e China prorrogam trégua comercial por mais seis meses, até julho de 2027",
   "Tecnologia: Tesla é processada após morte de médico em acidente com piloto automático",
-  "Mundo: El Niño na América do Sul: Paraguai declara catástrofe climática e coloca Exército nas ruas; 34 morrem no Peru",
+  "Mundo: Assembleia Geral da ONU confirma Catherine Pollard como chefe interina",
   "Tecnologia: Por que Canadá está pedindo à população que guarde dinheiro em espécie?",
-  "Mundo: Austríaco é multado em 150 euros pelo volume excessivo de seu despertador",
+  "Mundo: Chefe da ONU se une a apelo por Cuba e se diz 'profundamente preocupado'",
   "Tecnologia: OpenAI desativa modelo de IA após ele criar um mundo virtual para um 'casamento'",
-  "Mundo: Rússia faz mega-ataque a Kiev e sul da Ucrânia horas antes de cessar-fogo de Natal; 19 morrem",
+  "Mundo: Deslizamento de terra no Peru: número de mortos sobe para 54; 60 seguem desaparecidos",
   "Tecnologia: IA pode facilitar ataques a bancos e colocar dinheiro de clientes em risco? Entenda",
-  "Mundo: Trump tenta incorporar complexo da Cruz Vermelha em Washington à sua biblioteca presidencial"
+  "Mundo: VÍDEO: Milei imita choro para provocar oposição, e parlamentares deixam sessão na Argentina"
  ],
  "jogos": {
   "proximo": {

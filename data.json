@@ -1,17 +1,17 @@
 {
- "atualizado": "2026-12-22T23:28:23.235Z",
+ "atualizado": "2026-12-23T03:35:49.445Z",
  "clima": {
   "temp": 26,
-  "max": 33,
-  "min": 23,
-  "cond": "chuva",
-  "texto": "Chuva"
+  "max": 34,
+  "min": 24,
+  "cond": "nuvens",
+  "texto": "Nublado"
  },
  "noticias": [
   "Tecnologia: X fora do ar? Rede social tem instabilidade nesta terça-feira",
-  "Mundo: Marco Rubio e chanceler brasileiro chegam a acordo envolvendo embaixadores",
+  "Mundo: EUA e Brasil chegam a acordo para pôr fim a impasse sobre embaixadores",
   "Tecnologia: Itália intensifica cobrança de impostos sobre gigantes de tecnologia e inclui Spotify, TikTok e Google na mira",
-  "Mundo: Trump recebe novo premiê de Israel nos EUA: 'Me parece simpático, mas ouvi dizer que é bastante durão'",
+  "Mundo: Trump recebe novo premiê de Israel nos EUA e diz que 'não há plano imediato em relação ao Irã'",
   "Tecnologia: Por que Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia",
   "Mundo: Irã acusa EUA de estar por trás da morte de iranianos no Iraque e promete vingança",
   "Tecnologia: Vai viajar no fim do ano? Veja como proteger seus dados em caso de roubo ou perda do celular",
@@ -21,7 +21,7 @@
  ],
  "jogos": {
   "proximo": {
-   "quando": "2027-01-10T20:00Z",
+   "quando": "2027-01-10T23:30Z",
    "casa": "São Paulo",
    "fora": "Mirassol",
    "siglaCasa": "SAO",
@@ -34,7 +34,7 @@
   },
   "seguintes": [
    {
-    "quando": "2027-01-13T20:00Z",
+    "quando": "2027-01-15T00:30Z",
     "casa": "Portuguesa",
     "fora": "São Paulo",
     "siglaCasa": "PTG",
@@ -46,7 +46,7 @@
     "estado": "pre"
    },
    {
-    "quando": "2027-01-17T20:00Z",
+    "quando": "2027-01-17T23:30Z",
     "casa": "São Paulo",
     "fora": "Corinthians",
     "siglaCasa": "SAO",

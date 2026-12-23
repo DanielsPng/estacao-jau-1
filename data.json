@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-23T11:18:07.268Z",
+ "atualizado": "2026-12-23T18:06:38.137Z",
  "clima": {
-  "temp": 29,
+  "temp": 33,
   "max": 34,
   "min": 23,
   "cond": "sol",
   "texto": "Poucas nuvens"
  },
  "noticias": [
+  "Tecnologia: Trump diz 'vamos ver' sobre lei que restringe chips de IA à China",
+  "Mundo: VÍDEO: Milei imita choro para provocar oposição, e parlamentares deixam sessão na Argentina",
+  "Tecnologia: Tesla é processada após morte de médico em acidente com piloto automático",
+  "Mundo: El Niño na América do Sul: Paraguai declara catástrofe climática e coloca Exército nas ruas; 34 morrem no Peru",
   "Tecnologia: Por que Canadá está pedindo à população que guarde dinheiro em espécie?",
-  "Mundo: Trump acena com ruptura histórica na ajuda financeira a Israel e critica Netanyahu",
+  "Mundo: Austríaco é multado em 150 euros pelo volume excessivo de seu despertador",
   "Tecnologia: OpenAI desativa modelo de IA após ele criar um mundo virtual para um 'casamento'",
-  "Mundo: Por que Canadá está pedindo à população que guarde dinheiro em espécie?",
+  "Mundo: Rússia faz mega-ataque a Kiev e sul da Ucrânia horas antes de cessar-fogo de Natal; 19 morrem",
   "Tecnologia: IA pode facilitar ataques a bancos e colocar dinheiro de clientes em risco? Entenda",
-  "Mundo: Quênia declara o fim do surto de Ebola após contagem regressiva de 42 dias",
-  "Tecnologia: X fora do ar? Rede social tem instabilidade nesta terça-feira",
-  "Mundo: Trump publica vídeo de Clint Eastwood após morte do ator aos 96 anos",
-  "Tecnologia: Itália intensifica cobrança de impostos sobre gigantes de tecnologia e inclui Spotify, TikTok e Google na mira",
-  "Mundo: EUA e Brasil chegam a acordo para pôr fim a impasse sobre embaixadores"
+  "Mundo: Trump tenta incorporar complexo da Cruz Vermelha em Washington à sua biblioteca presidencial"
  ],
  "jogos": {
   "proximo": {

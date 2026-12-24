@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-24T11:17:23.506Z",
+ "atualizado": "2026-12-24T17:53:52.327Z",
  "clima": {
-  "temp": 29,
+  "temp": 34,
   "max": 35,
   "min": 24,
-  "cond": "sol",
-  "texto": "Poucas nuvens"
+  "cond": "chuva",
+  "texto": "Chuva"
  },
  "noticias": [
+  "Tecnologia: China diz que 'responderá com firmeza' caso lei dos EUA que restringe exportações de chips entre em vigor",
+  "Mundo: Pacientes com câncer contestam acordo bilionário da Bayer para encerrar processos contra agrotóxico glifosato",
+  "Tecnologia: Justiça da Holanda manda Meta suspender vendas de óculos inteligentes por risco à privacidade",
+  "Mundo: Simone Mendes barrada nos EUA: governo Trump cita 'indícios de informações falsas' ao comentar o caso",
   "Tecnologia: IA está tirando empregos dos jovens? Estudos reforçam preocupação",
-  "Mundo: Quem são os cristãos que não comemoram o Natal?",
+  "Mundo: França reforça segurança no Natal e Ano-Novo diante de ameaça terrorista",
   "Tecnologia: Trump diz 'vamos ver' sobre lei que restringe chips de IA à China",
-  "Mundo: Como é o Natal no Japão, onde a noite de 24 de dezembro parece o Dia dos Namorados",
+  "Mundo: Ucrânia denuncia mais de 100 violações da Rússia do cessar-fogo; Putin minimiza",
   "Tecnologia: Tesla é processada após morte de médico em acidente com piloto automático",
-  "Mundo: Atentado a bomba deixa ao menos 27 mortos no Paquistão",
-  "Tecnologia: Por que Canadá está pedindo à população que guarde dinheiro em espécie?",
-  "Mundo: IA está tirando empregos dos jovens? Estudos reforçam preocupação",
-  "Tecnologia: OpenAI desativa modelo de IA após ele criar um mundo virtual para um 'casamento'",
-  "Mundo: Incêndio destrói centenas de casas em assentamento na Cidade do Cabo, na África do Sul"
+  "Mundo: China diz que 'responderá com firmeza' caso lei dos EUA que restringe exportações de chips entre em vigor"
  ],
  "jogos": {
   "proximo": {

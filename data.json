@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-24T17:53:52.327Z",
+ "atualizado": "2026-12-24T22:38:49.534Z",
  "clima": {
-  "temp": 34,
+  "temp": 29,
   "max": 35,
   "min": 24,
-  "cond": "chuva",
-  "texto": "Chuva"
+  "cond": "sol",
+  "texto": "Céu limpo"
  },
  "noticias": [
+  "Tecnologia: Trump diz que assinará lei que restringe acesso da China a chips de IA dos EUA",
+  "Mundo: ASSISTA: Papa Leão XIV celebra Missa do Galo",
   "Tecnologia: China diz que 'responderá com firmeza' caso lei dos EUA que restringe exportações de chips entre em vigor",
-  "Mundo: Pacientes com câncer contestam acordo bilionário da Bayer para encerrar processos contra agrotóxico glifosato",
+  "Mundo: Papa Leão XIV celebra Missa do Galo no Vaticano; mensagem de Natal destaca luz em meio à escuridão",
   "Tecnologia: Justiça da Holanda manda Meta suspender vendas de óculos inteligentes por risco à privacidade",
-  "Mundo: Simone Mendes barrada nos EUA: governo Trump cita 'indícios de informações falsas' ao comentar o caso",
+  "Mundo: Trump diz que assinará lei que restringe acesso da China a chips de IA dos EUA",
   "Tecnologia: IA está tirando empregos dos jovens? Estudos reforçam preocupação",
-  "Mundo: França reforça segurança no Natal e Ano-Novo diante de ameaça terrorista",
+  "Mundo: Por que as tensões entre EUA e Cuba estão crescendo agora?",
   "Tecnologia: Trump diz 'vamos ver' sobre lei que restringe chips de IA à China",
-  "Mundo: Ucrânia denuncia mais de 100 violações da Rússia do cessar-fogo; Putin minimiza",
-  "Tecnologia: Tesla é processada após morte de médico em acidente com piloto automático",
-  "Mundo: China diz que 'responderá com firmeza' caso lei dos EUA que restringe exportações de chips entre em vigor"
+  "Mundo: 'Divórcio do século' na Coreia do Sul chega ao fim com acordo de US$ 700 milhões"
  ],
  "jogos": {
   "proximo": {

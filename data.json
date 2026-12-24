@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-24T03:37:50.637Z",
+ "atualizado": "2026-12-24T11:17:23.506Z",
  "clima": {
-  "temp": 26,
+  "temp": 29,
   "max": 35,
   "min": 24,
-  "cond": "nuvens",
-  "texto": "Nublado"
+  "cond": "sol",
+  "texto": "Poucas nuvens"
  },
  "noticias": [
+  "Tecnologia: IA está tirando empregos dos jovens? Estudos reforçam preocupação",
+  "Mundo: Quem são os cristãos que não comemoram o Natal?",
   "Tecnologia: Trump diz 'vamos ver' sobre lei que restringe chips de IA à China",
-  "Mundo: Trabalhadores presos em mina inundada são resgatados na Bolívia",
+  "Mundo: Como é o Natal no Japão, onde a noite de 24 de dezembro parece o Dia dos Namorados",
   "Tecnologia: Tesla é processada após morte de médico em acidente com piloto automático",
-  "Mundo: Cessar-fogo entre Ucrânia e Rússia começa e Trump diz: 'Espero que honrem'",
+  "Mundo: Atentado a bomba deixa ao menos 27 mortos no Paquistão",
   "Tecnologia: Por que Canadá está pedindo à população que guarde dinheiro em espécie?",
-  "Mundo: EUA e China prorrogam trégua comercial por mais seis meses, até julho de 2027",
+  "Mundo: IA está tirando empregos dos jovens? Estudos reforçam preocupação",
   "Tecnologia: OpenAI desativa modelo de IA após ele criar um mundo virtual para um 'casamento'",
-  "Mundo: Brasil diz que exercícios militares dos EUA perto de Cuba são 'ameaça à paz' e que ação militar agravaria 'tragédia humanitária'",
-  "Tecnologia: IA pode facilitar ataques a bancos e colocar dinheiro de clientes em risco? Entenda",
-  "Mundo: Assembleia Geral da ONU confirma Catherine Pollard como chefe interina"
+  "Mundo: Incêndio destrói centenas de casas em assentamento na Cidade do Cabo, na África do Sul"
  ],
  "jogos": {
   "proximo": {

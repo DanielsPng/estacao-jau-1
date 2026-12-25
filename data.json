@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-25T17:20:01.512Z",
+ "atualizado": "2026-12-25T22:06:33.811Z",
  "clima": {
-  "temp": 31,
-  "max": 34,
+  "temp": 30,
+  "max": 35,
   "min": 23,
-  "cond": "chuva",
-  "texto": "Chuva"
+  "cond": "sol",
+  "texto": "Poucas nuvens"
  },
  "noticias": [
   "Tecnologia: Rei Charles III faz apelo para que IA não 'ofusque' qualidades humanas",
-  "Mundo: Tumulto mata 19 pessoas na Nigéria após notícia falsa sobre distribuição de arroz no Natal",
+  "Mundo: Sobe para 73 número de mortos em avalanche de lama após fortes chuvas no Peru",
   "Tecnologia: Em mensagem de Natal, papa Leão XIV pede que mundo 'desperte' para riscos da IA",
-  "Mundo: Europeus encaram banho gelado em mergulho tradicional de Natal; veja FOTOS e VÍDEO",
+  "Mundo: Pelo menos cinco trabalhadores morrem em explosão em mina de carvão na Índia",
   "Tecnologia: Coreia do Sul diz que suposto ataque hacker com IA expôs dados de 860 mil viajantes",
-  "Mundo: Rei Charles, William e Kate participam de missa de Natal; Camilla se recupera de gripe",
+  "Mundo: Homem é preso após vítima de abuso fazer sinal para desconhecida",
   "Tecnologia: Trump diz que assinará lei que restringe acesso da China a chips de IA dos EUA",
-  "Mundo: Em mensagem de Natal, papa Leão XIV pede que mundo 'desperte' para riscos da IA",
+  "Mundo: Nos EUA, tempestades prejudicam viagens, e inverno não dá trégua durante as festas de fim de ano",
   "Tecnologia: China diz que 'responderá com firmeza' caso lei dos EUA que restringe exportações de chips entre em vigor",
-  "Mundo: Rússia e Ucrânia trocam acusações de violação do cessar-fogo de Natal; ataques deixam mortos e feridos"
+  "Mundo: Rei Charles III faz apelo para que IA não 'ofusque' qualidades humanas"
  ],
  "jogos": {
   "proximo": {

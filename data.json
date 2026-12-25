@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-25T10:12:14.109Z",
+ "atualizado": "2026-12-25T17:20:01.512Z",
  "clima": {
-  "temp": 25,
+  "temp": 31,
   "max": 34,
-  "min": 22,
-  "cond": "sol",
-  "texto": "Céu limpo"
+  "min": 23,
+  "cond": "chuva",
+  "texto": "Chuva"
  },
  "noticias": [
+  "Tecnologia: Rei Charles III faz apelo para que IA não 'ofusque' qualidades humanas",
+  "Mundo: Tumulto mata 19 pessoas na Nigéria após notícia falsa sobre distribuição de arroz no Natal",
+  "Tecnologia: Em mensagem de Natal, papa Leão XIV pede que mundo 'desperte' para riscos da IA",
+  "Mundo: Europeus encaram banho gelado em mergulho tradicional de Natal; veja FOTOS e VÍDEO",
   "Tecnologia: Coreia do Sul diz que suposto ataque hacker com IA expôs dados de 860 mil viajantes",
-  "Mundo: China diz que EUA devem 'cessar ameaças de uso da força' contra Cuba",
+  "Mundo: Rei Charles, William e Kate participam de missa de Natal; Camilla se recupera de gripe",
   "Tecnologia: Trump diz que assinará lei que restringe acesso da China a chips de IA dos EUA",
-  "Mundo: Coreia do Sul diz que suposto ataque hacker com IA expôs dados de 860 mil viajantes",
+  "Mundo: Em mensagem de Natal, papa Leão XIV pede que mundo 'desperte' para riscos da IA",
   "Tecnologia: China diz que 'responderá com firmeza' caso lei dos EUA que restringe exportações de chips entre em vigor",
-  "Mundo: Natal em Nova York atrai 8 milhões de turistas com luzes, atrações e tradições",
-  "Tecnologia: Justiça da Holanda manda Meta suspender vendas de óculos inteligentes por risco à privacidade",
-  "Mundo: Rússia e Ucrânia iniciam trégua de Natal após onda de ataques",
-  "Tecnologia: IA está tirando empregos dos jovens? Estudos reforçam preocupação",
-  "Mundo: Papa Leão XIV celebra Missa do Galo"
+  "Mundo: Rússia e Ucrânia trocam acusações de violação do cessar-fogo de Natal; ataques deixam mortos e feridos"
  ],
  "jogos": {
   "proximo": {

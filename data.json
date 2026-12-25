@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-25T02:56:53.673Z",
+ "atualizado": "2026-12-25T10:12:14.109Z",
  "clima": {
-  "temp": 27,
-  "max": 35,
-  "min": 24,
+  "temp": 25,
+  "max": 34,
+  "min": 22,
   "cond": "sol",
   "texto": "Céu limpo"
  },
  "noticias": [
+  "Tecnologia: Coreia do Sul diz que suposto ataque hacker com IA expôs dados de 860 mil viajantes",
+  "Mundo: China diz que EUA devem 'cessar ameaças de uso da força' contra Cuba",
   "Tecnologia: Trump diz que assinará lei que restringe acesso da China a chips de IA dos EUA",
-  "Mundo: Natal em Nova York atrai 8 milhões de turistas com luzes, atrações e tradições",
+  "Mundo: Coreia do Sul diz que suposto ataque hacker com IA expôs dados de 860 mil viajantes",
   "Tecnologia: China diz que 'responderá com firmeza' caso lei dos EUA que restringe exportações de chips entre em vigor",
-  "Mundo: Rússia e Ucrânia iniciam trégua de Natal após onda de ataques",
+  "Mundo: Natal em Nova York atrai 8 milhões de turistas com luzes, atrações e tradições",
   "Tecnologia: Justiça da Holanda manda Meta suspender vendas de óculos inteligentes por risco à privacidade",
-  "Mundo: Papa Leão XIV celebra Missa do Galo",
+  "Mundo: Rússia e Ucrânia iniciam trégua de Natal após onda de ataques",
   "Tecnologia: IA está tirando empregos dos jovens? Estudos reforçam preocupação",
-  "Mundo: Papa Leão XIV celebra Missa do Galo no Vaticano e pede que 'paz do Natal' chegue a todo o mundo",
-  "Tecnologia: Trump diz 'vamos ver' sobre lei que restringe chips de IA à China",
-  "Mundo: Trump diz que assinará lei que restringe acesso da China a chips de IA dos EUA"
+  "Mundo: Papa Leão XIV celebra Missa do Galo"
  ],
  "jogos": {
   "proximo": {
@@ -41,7 +41,7 @@
     "siglaFora": "SAO",
     "emCasa": false,
     "campeonato": "Paulistão",
-    "local": "",
+    "local": "Estádio Distrital do Jardim Inamar",
     "placar": null,
     "estado": "pre"
    },
@@ -53,7 +53,7 @@
     "siglaFora": "COR",
     "emCasa": true,
     "campeonato": "Paulistão",
-    "local": "",
+    "local": "Estádio Cícero Pompeu de Toledo",
     "placar": null,
     "estado": "pre"
    }

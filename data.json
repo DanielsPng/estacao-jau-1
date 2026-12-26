@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-26T02:32:52.418Z",
+ "atualizado": "2026-12-26T09:37:35.509Z",
  "clima": {
-  "temp": 26,
-  "max": 35,
+  "temp": 24,
+  "max": 36,
   "min": 23,
-  "cond": "nuvens",
-  "texto": "Nublado"
+  "cond": "sol",
+  "texto": "Poucas nuvens"
  },
  "noticias": [
   "Tecnologia: O cerco internacional aos óculos inteligentes da Meta",
-  "Mundo: Finlândia suspeita de nova invasão de seu espaço aéreo pela Rússia",
+  "Mundo: Rússia ataca Kiev com mísseis após fim de trégua de Natal e deixa 1 morto e 13 feridos",
   "Tecnologia: Rei Charles III faz apelo para que IA não 'ofusque' qualidades humanas",
-  "Mundo: O cerco internacional aos óculos inteligentes da Meta",
+  "Mundo: EUA e China conseguirão manter sua frágil trégua em 2027?",
   "Tecnologia: Em mensagem de Natal, papa Leão XIV pede que mundo 'desperte' para riscos da IA",
-  "Mundo: Chega ao fim a trégua de Natal entre Ucrânia e Rússia",
+  "Mundo: Finlândia suspeita de nova invasão de seu espaço aéreo pela Rússia",
   "Tecnologia: Coreia do Sul diz que suposto ataque hacker com IA expôs dados de 860 mil viajantes",
-  "Mundo: Sobe para 73 número de mortos em avalanche de lama após fortes chuvas no Peru",
+  "Mundo: O cerco internacional aos óculos inteligentes da Meta",
   "Tecnologia: Trump diz que assinará lei que restringe acesso da China a chips de IA dos EUA",
-  "Mundo: Pelo menos cinco trabalhadores morrem em explosão em mina de carvão na Índia"
+  "Mundo: Chega ao fim a trégua de Natal entre Ucrânia e Rússia"
  ],
  "jogos": {
   "proximo": {

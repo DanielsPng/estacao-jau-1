@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-26T16:08:53.064Z",
+ "atualizado": "2026-12-26T20:17:25.895Z",
  "clima": {
-  "temp": 24,
+  "temp": 34,
   "max": 36,
   "min": 23,
   "cond": "sol",
@@ -9,15 +9,15 @@
  },
  "noticias": [
   "Tecnologia: O cerco internacional aos óculos inteligentes da Meta",
-  "Mundo: Israel bombardear Gaza após o Natal, e ataques matam 8, incluindo uma criança",
+  "Mundo: Como Cuba se preparou por décadas para uma invasão dos EUA",
   "Tecnologia: Rei Charles III faz apelo para que IA não 'ofusque' qualidades humanas",
-  "Mundo: Kim Jong-un inaugura estação de esqui turística na Coreia do Norte ao lado da filha",
+  "Mundo: VÍDEO: Navio de guerra dos EUA é avistado perto da costa de Cuba",
   "Tecnologia: Em mensagem de Natal, papa Leão XIV pede que mundo 'desperte' para riscos da IA",
-  "Mundo: 20 mulheres morrem em segundo tumulto durante distribuição de alimentos de Natal na Nigéria",
+  "Mundo: Japão pode legalizar casamento entre pessoas do mesmo sexo em 2027",
   "Tecnologia: Coreia do Sul diz que suposto ataque hacker com IA expôs dados de 860 mil viajantes",
-  "Mundo: Ataque de drone deixa 7 mortos e 60 feridos em escola do Iêmen que abrigava refugiados",
+  "Mundo: Israel bombardeia Gaza após o Natal, e ataques matam 8, incluindo uma criança",
   "Tecnologia: Trump diz que assinará lei que restringe acesso da China a chips de IA dos EUA",
-  "Mundo: Influenciadora sul-africana Sbahle Mpisane, de 33 anos, é encontrada morta em Joanesburgo"
+  "Mundo: Kim Jong-un inaugura estação de esqui turística na Coreia do Norte ao lado da filha"
  ],
  "jogos": {
   "proximo": {

@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-26T20:17:25.895Z",
+ "atualizado": "2026-12-26T23:55:39.847Z",
  "clima": {
-  "temp": 34,
+  "temp": 27,
   "max": 36,
   "min": 23,
   "cond": "sol",
-  "texto": "Poucas nuvens"
+  "texto": "Céu limpo"
  },
  "noticias": [
   "Tecnologia: O cerco internacional aos óculos inteligentes da Meta",
-  "Mundo: Como Cuba se preparou por décadas para uma invasão dos EUA",
+  "Mundo: República Dominicana apreende combustível destinado a Cuba com apoio dos EUA",
   "Tecnologia: Rei Charles III faz apelo para que IA não 'ofusque' qualidades humanas",
-  "Mundo: VÍDEO: Navio de guerra dos EUA é avistado perto da costa de Cuba",
+  "Mundo: México relata denúncias de agressão sexual contra duas mulheres detidas nos EUA",
   "Tecnologia: Em mensagem de Natal, papa Leão XIV pede que mundo 'desperte' para riscos da IA",
-  "Mundo: Japão pode legalizar casamento entre pessoas do mesmo sexo em 2027",
+  "Mundo: Exército dos EUA reposiciona aviões-tanque na Flórida, perto de Cuba",
   "Tecnologia: Coreia do Sul diz que suposto ataque hacker com IA expôs dados de 860 mil viajantes",
-  "Mundo: Israel bombardeia Gaza após o Natal, e ataques matam 8, incluindo uma criança",
+  "Mundo: Acusado de jogar bebês gêmeas pela janela tem prisão decretada na França",
   "Tecnologia: Trump diz que assinará lei que restringe acesso da China a chips de IA dos EUA",
-  "Mundo: Kim Jong-un inaugura estação de esqui turística na Coreia do Norte ao lado da filha"
+  "Mundo: Como Cuba se preparou por décadas para uma invasão dos EUA"
  ],
  "jogos": {
   "proximo": {

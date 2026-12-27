@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-27T17:58:30.096Z",
+ "atualizado": "2026-12-27T22:05:44.509Z",
  "clima": {
-  "temp": 29,
-  "max": 35,
+  "temp": 27,
+  "max": 34,
   "min": 24,
-  "cond": "chuva",
-  "texto": "Tempestade"
+  "cond": "nuvens",
+  "texto": "Nublado"
  },
  "noticias": [
   "Tecnologia: Projeções para o futuro da gerontecnologia",
-  "Mundo: Atleta brasileira presa na Rússia retorna ao Brasil após acordo que extraditou cidadão russo",
+  "Mundo: Trump anuncia que não assinará lei sobre exportação de chips de IA e critica impactos na relação com a China",
   "Tecnologia: O cerco internacional aos óculos inteligentes da Meta",
-  "Mundo: Psiquiatra condenada pela morte de Maradona classifica decisão como 'totalmente injusta'",
+  "Mundo: Líder da esquerda francesa denuncia preparação de \"invasão violenta\" de Cuba pelos EUA",
   "Tecnologia: Rei Charles III faz apelo para que IA não 'ofusque' qualidades humanas",
-  "Mundo: Ucrânia anuncia ataque inédito à Rússia usando apenas mísseis próprios",
+  "Mundo: Houthis reportam 18 mortos em ataque saudita em Taiz; governo nega",
   "Tecnologia: Em mensagem de Natal, papa Leão XIV pede que mundo 'desperte' para riscos da IA",
-  "Mundo: Sobe para 21 o nº de pessoas que morreram esmagadas antes de show em Camarões",
+  "Mundo: Iranianos relatam escalada de tortura e execuções: 'Regime quer traumatizar uma geração'",
   "Tecnologia: Coreia do Sul diz que suposto ataque hacker com IA expôs dados de 860 mil viajantes",
-  "Mundo: Presidente do Banco Central de Israel renuncia após oito anos no cargo"
+  "Mundo: Jogadora Letícia Villar, libertada após troca de presos com a Rússia, chega ao ES e deixa aeroporto escondida"
  ],
  "jogos": {
   "proximo": {

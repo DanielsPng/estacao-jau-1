@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-27T11:58:52.903Z",
+ "atualizado": "2026-12-27T17:58:30.096Z",
  "clima": {
-  "temp": 31,
+  "temp": 29,
   "max": 35,
   "min": 24,
-  "cond": "sol",
-  "texto": "Poucas nuvens"
+  "cond": "chuva",
+  "texto": "Tempestade"
  },
  "noticias": [
   "Tecnologia: Projeções para o futuro da gerontecnologia",
-  "Mundo: Israel lança onda de ataques no Líbano após matar comandante do Hezbollah",
+  "Mundo: Atleta brasileira presa na Rússia retorna ao Brasil após acordo que extraditou cidadão russo",
   "Tecnologia: O cerco internacional aos óculos inteligentes da Meta",
-  "Mundo: O que é a Câmara dos Lordes que o governo do Reino Unido quer abolir após quase 7 séculos de história",
+  "Mundo: Psiquiatra condenada pela morte de Maradona classifica decisão como 'totalmente injusta'",
   "Tecnologia: Rei Charles III faz apelo para que IA não 'ofusque' qualidades humanas",
-  "Mundo: Sérvia realiza eleição presidencial após explosões mortais em fábrica",
+  "Mundo: Ucrânia anuncia ataque inédito à Rússia usando apenas mísseis próprios",
   "Tecnologia: Em mensagem de Natal, papa Leão XIV pede que mundo 'desperte' para riscos da IA",
-  "Mundo: Comandante do Hezbollah é morto em ataque israelense, afirma grupo",
+  "Mundo: Sobe para 21 o nº de pessoas que morreram esmagadas antes de show em Camarões",
   "Tecnologia: Coreia do Sul diz que suposto ataque hacker com IA expôs dados de 860 mil viajantes",
-  "Mundo: Presidente de Cuba diz que a ilha não se renderá diante de uma agressão dos EUA"
+  "Mundo: Presidente do Banco Central de Israel renuncia após oito anos no cargo"
  ],
  "jogos": {
   "proximo": {

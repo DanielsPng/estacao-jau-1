@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-27T05:19:40.539Z",
+ "atualizado": "2026-12-27T11:58:52.903Z",
  "clima": {
-  "temp": 26,
-  "max": 36,
-  "min": 25,
+  "temp": 31,
+  "max": 35,
+  "min": 24,
   "cond": "sol",
-  "texto": "Céu limpo"
+  "texto": "Poucas nuvens"
  },
  "noticias": [
+  "Tecnologia: Projeções para o futuro da gerontecnologia",
+  "Mundo: Israel lança onda de ataques no Líbano após matar comandante do Hezbollah",
   "Tecnologia: O cerco internacional aos óculos inteligentes da Meta",
-  "Mundo: Comandante do Hezbollah é morto em ataque israelense, afirma grupo",
+  "Mundo: O que é a Câmara dos Lordes que o governo do Reino Unido quer abolir após quase 7 séculos de história",
   "Tecnologia: Rei Charles III faz apelo para que IA não 'ofusque' qualidades humanas",
-  "Mundo: Presidente de Cuba diz que a ilha não se renderá diante de uma agressão dos EUA",
+  "Mundo: Sérvia realiza eleição presidencial após explosões mortais em fábrica",
   "Tecnologia: Em mensagem de Natal, papa Leão XIV pede que mundo 'desperte' para riscos da IA",
-  "Mundo: Tumulto antes de show deixa 9 mortos em Camarões",
+  "Mundo: Comandante do Hezbollah é morto em ataque israelense, afirma grupo",
   "Tecnologia: Coreia do Sul diz que suposto ataque hacker com IA expôs dados de 860 mil viajantes",
-  "Mundo: República Dominicana apreende combustível destinado a Cuba com apoio dos EUA",
-  "Tecnologia: Trump diz que assinará lei que restringe acesso da China a chips de IA dos EUA",
-  "Mundo: México relata denúncias de agressão sexual contra duas mulheres detidas nos EUA"
+  "Mundo: Presidente de Cuba diz que a ilha não se renderá diante de uma agressão dos EUA"
  ],
  "jogos": {
   "proximo": {

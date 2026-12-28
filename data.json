@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-27T22:05:44.509Z",
+ "atualizado": "2026-12-28T02:18:35.918Z",
  "clima": {
-  "temp": 27,
+  "temp": 24,
   "max": 34,
   "min": 24,
-  "cond": "nuvens",
-  "texto": "Nublado"
+  "cond": "sol",
+  "texto": "Poucas nuvens"
  },
  "noticias": [
+  "Tecnologia: Trump recua e diz que não assinará lei que restringe chips à China",
+  "Mundo: Trump diz que Fed é o \"maior\" inimigo dos EUA, à frente de China e Rússia",
   "Tecnologia: Projeções para o futuro da gerontecnologia",
-  "Mundo: Trump anuncia que não assinará lei sobre exportação de chips de IA e critica impactos na relação com a China",
+  "Mundo: Professor Radomir Saicic declara vitória em eleição presidencial na Sérvia",
   "Tecnologia: O cerco internacional aos óculos inteligentes da Meta",
-  "Mundo: Líder da esquerda francesa denuncia preparação de \"invasão violenta\" de Cuba pelos EUA",
+  "Mundo: Cuba nega ameaça militar aos EUA e reivindica direito de defesa",
   "Tecnologia: Rei Charles III faz apelo para que IA não 'ofusque' qualidades humanas",
-  "Mundo: Houthis reportam 18 mortos em ataque saudita em Taiz; governo nega",
+  "Mundo: Milei diz que 'apoiar a libertação' de Cuba é uma 'obrigação moral'",
   "Tecnologia: Em mensagem de Natal, papa Leão XIV pede que mundo 'desperte' para riscos da IA",
-  "Mundo: Iranianos relatam escalada de tortura e execuções: 'Regime quer traumatizar uma geração'",
-  "Tecnologia: Coreia do Sul diz que suposto ataque hacker com IA expôs dados de 860 mil viajantes",
-  "Mundo: Jogadora Letícia Villar, libertada após troca de presos com a Rússia, chega ao ES e deixa aeroporto escondida"
+  "Mundo: Trump recua e diz que não assinará lei que restringe chips à China"
  ],
  "jogos": {
   "proximo": {

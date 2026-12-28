@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-28T10:13:12.730Z",
+ "atualizado": "2026-12-28T21:01:48.056Z",
  "clima": {
-  "temp": 23,
-  "max": 35,
-  "min": 22,
+  "temp": 30,
+  "max": 34,
+  "min": 21,
   "cond": "sol",
-  "texto": "Poucas nuvens"
+  "texto": "Céu limpo"
  },
  "noticias": [
-  "Tecnologia: Como o smartwatch sabe que estou dormindo?",
-  "Mundo: EUA lançam ataque contra Cuba; bairro cubano em Miami tem celebração nas ruas",
+  "Tecnologia: 'Bom de cama': saiba como o smartwatch mede o sono no pulso",
+  "Mundo: Brasileiros em Cuba tentam antecipar volta ao país após ataque dos EUA, diz agência de turismo",
   "Tecnologia: Celular caiu na água: saiba o que fazer para salvar o aparelho",
-  "Mundo: Little Havana: bairro em Miami tem celebração nas ruas após Trump atacar  Cuba",
+  "Mundo: Putin admite invasão do espaço aéreo da Finlândia por míssil russo; artefato foi abatido",
   "Tecnologia: Caso Nvidia: Singapura acusa 5 pessoas e 7 empresas por transferência ilegal de chips",
-  "Mundo: Rússia condena ataque dos EUA contra Cuba: 'Agressão não provocada'; veja repercussão",
+  "Mundo: Bombeiros brasileiros resgatam 10 pessoas da mesma família que ficaram ilhadas após inundações no Paraguai",
   "Tecnologia: Trump recua e diz que não assinará lei que restringe chips à China",
-  "Mundo: Cuba diz que ataque dos EUA foi 'criminoso' e violou o direito internacional; 'Pátria ou morte, venceremos', diz vice-chanceler",
+  "Mundo: Presidente de Cuba participa de ato em Havana e nega negociação com os EUA: 'Não dialogamos sob pressão'",
   "Tecnologia: Projeções para o futuro da gerontecnologia",
-  "Mundo: Testemunha de ataque militar dos EUA contra Cuba descreve cenas de 'pânico'"
+  "Mundo: Ataques a Cuba levam democratas a buscar restrições aos poderes de guerra de Trump"
  ],
  "jogos": {
   "proximo": {

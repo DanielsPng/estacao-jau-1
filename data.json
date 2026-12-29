@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-28T21:01:48.056Z",
+ "atualizado": "2026-12-29T03:55:56.309Z",
  "clima": {
-  "temp": 30,
-  "max": 34,
-  "min": 21,
+  "temp": 25,
+  "max": 36,
+  "min": 23,
   "cond": "sol",
   "texto": "Céu limpo"
  },
  "noticias": [
-  "Tecnologia: 'Bom de cama': saiba como o smartwatch mede o sono no pulso",
-  "Mundo: Brasileiros em Cuba tentam antecipar volta ao país após ataque dos EUA, diz agência de turismo",
+  "Tecnologia: Como o smartwatch descobre quando você dorme e acorda",
+  "Mundo: O bombardeio americano a Havana e a crise humanitária em Cuba - O Assunto #1874",
   "Tecnologia: Celular caiu na água: saiba o que fazer para salvar o aparelho",
-  "Mundo: Putin admite invasão do espaço aéreo da Finlândia por míssil russo; artefato foi abatido",
+  "Mundo: 'Ilegal e irresponsável', 'Trump fora da lei': imprensa internacional repercute ataque a Cuba",
   "Tecnologia: Caso Nvidia: Singapura acusa 5 pessoas e 7 empresas por transferência ilegal de chips",
-  "Mundo: Bombeiros brasileiros resgatam 10 pessoas da mesma família que ficaram ilhadas após inundações no Paraguai",
+  "Mundo: EUA atacam Cuba: relembre todos os ataques e as ameaças do 2º governo de Trump",
   "Tecnologia: Trump recua e diz que não assinará lei que restringe chips à China",
-  "Mundo: Presidente de Cuba participa de ato em Havana e nega negociação com os EUA: 'Não dialogamos sob pressão'",
+  "Mundo: 'Experimento de garagem': drones apontados por Trump como ameaça de Cuba são improvisados e têm modelo vendido na internet",
   "Tecnologia: Projeções para o futuro da gerontecnologia",
-  "Mundo: Ataques a Cuba levam democratas a buscar restrições aos poderes de guerra de Trump"
+  "Mundo: Ataque dos EUA a Cuba: o que se sabe sobre a ofensiva militar ordenada por Trump"
  ],
  "jogos": {
   "proximo": {

@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-29T12:14:50.781Z",
+ "atualizado": "2026-12-29T20:20:40.467Z",
  "clima": {
-  "temp": 31,
+  "temp": 33,
   "max": 36,
   "min": 23,
-  "cond": "sol",
-  "texto": "Céu limpo"
+  "cond": "chuva",
+  "texto": "Chuva"
  },
  "noticias": [
+  "Tecnologia: Zuckerberg, Altman, Musk e outros executivos da IA prestarão depoimento ao Congresso dos EUA",
+  "Mundo: Governo cubano detém opositores após ataques dos Estados Unidos",
   "Tecnologia: Como o smartwatch descobre quando você dorme e acorda",
-  "Mundo: Rússia e Ucrânia devem trocar 700 prisioneiros de guerra em meio a alerta de novo ataque russo",
+  "Mundo: Por que cachorro dado de presente ao papa causa controvérsia no Vaticano",
   "Tecnologia: Celular caiu na água: saiba o que fazer para salvar o aparelho",
-  "Mundo: Vaticano diz que papa Leão XIV ganhou cão de presente e divulga FOTOS",
+  "Mundo: Na ONU, EUA dizem que 'Trump cumpriu seu dever'; Cuba chama ataque de 'agressão covarde'",
   "Tecnologia: Caso Nvidia: Singapura acusa 5 pessoas e 7 empresas por transferência ilegal de chips",
-  "Mundo: VÍDEO: câmera de segurança flagra momento de ataque dos EUA em Cuba",
+  "Mundo: Rei da Espanha encarrega líder da direita Núñez Feijóo de formar governo",
   "Tecnologia: Trump recua e diz que não assinará lei que restringe chips à China",
-  "Mundo: Como Rússia e China podem se beneficiar de ataque dos EUA a Cuba",
-  "Tecnologia: Projeções para o futuro da gerontecnologia",
-  "Mundo: Menino de 11 anos é escolhido como novo líder espiritual da Mongólia; VÍDEO"
+  "Mundo: Três possíveis respostas de Cuba ao ataque dos EUA"
  ],
  "jogos": {
   "proximo": {

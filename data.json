@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-30T08:31:28.543Z",
+ "atualizado": "2026-12-30T16:53:57.639Z",
  "clima": {
-  "temp": 25,
-  "max": 37,
-  "min": 25,
+  "temp": 36,
+  "max": 36,
+  "min": 26,
   "cond": "sol",
   "texto": "Céu limpo"
  },
  "noticias": [
+  "Tecnologia: Diretor da Meta pede desculpas após chamar humanos de 'retardados' e dizer que IA vai substituí-los",
+  "Mundo: Ano Novo 2027: veja a virada pelo mundo",
+  "Tecnologia: Google afirma que hacker acessou códigos de dois modelos de IA",
+  "Mundo: Presidente de Cuba diz que drones mostrados em fotos pelos EUA não representavam 'nenhuma ameaça'",
   "Tecnologia: VÍDEO: Veja as notícias mais inusitadas (e reais) de 2026, de estátua do Diabo a alerta de 'misantropia'",
-  "Mundo: EUA violaram direito internacional ao atacar Cuba? E quais podem ser as consequências para Trump",
+  "Mundo: Gucci é alvo de críticas após executivos dizerem que clientes foram 'roubados' e 'ordenhados como vacas'",
   "Tecnologia: Zuckerberg, Altman, Musk e outros executivos da IA prestarão depoimento ao Congresso dos EUA",
-  "Mundo: Explosão que derrubou prédio e matou 8 na Alemanha pode ter sido causada por morador",
+  "Mundo: Irã acusa Israel de assassinar cientista iraniano",
   "Tecnologia: Como o smartwatch descobre quando você dorme e acorda",
-  "Mundo: Mais de 60 contas recém-criadas em plataforma apostaram em ataque dos EUA a Cuba horas antes de ação militar, diz empresa",
-  "Tecnologia: Celular caiu na água: saiba o que fazer para salvar o aparelho",
-  "Mundo: Kim Jong Un critica ataque dos EUA contra Cuba, mas diz ter 'bons sentimentos' em relação a Trump",
-  "Tecnologia: Caso Nvidia: Singapura acusa 5 pessoas e 7 empresas por transferência ilegal de chips",
-  "Mundo: EUA flexibilizam restrições a voos sobre Cuba, mas interrupções seguem"
+  "Mundo: Papa Leão XIV aceita renúncia de cardeal espanhol acusado de abuso sexual contra mulheres"
  ],
  "jogos": {
   "proximo": {

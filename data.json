@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-30T01:29:13.285Z",
+ "atualizado": "2026-12-30T08:31:28.543Z",
  "clima": {
-  "temp": 29,
-  "max": 36,
-  "min": 23,
+  "temp": 25,
+  "max": 37,
+  "min": 25,
   "cond": "sol",
   "texto": "Céu limpo"
  },
  "noticias": [
+  "Tecnologia: VÍDEO: Veja as notícias mais inusitadas (e reais) de 2026, de estátua do Diabo a alerta de 'misantropia'",
+  "Mundo: EUA violaram direito internacional ao atacar Cuba? E quais podem ser as consequências para Trump",
   "Tecnologia: Zuckerberg, Altman, Musk e outros executivos da IA prestarão depoimento ao Congresso dos EUA",
-  "Mundo: Trump defende ataque a Cuba em discurso para aliados; Cuba chama ataque de 'agressão covarde'",
+  "Mundo: Explosão que derrubou prédio e matou 8 na Alemanha pode ter sido causada por morador",
   "Tecnologia: Como o smartwatch descobre quando você dorme e acorda",
-  "Mundo: Lula liga para o presidente de Cuba para tratar do ataque militar dos EUA",
+  "Mundo: Mais de 60 contas recém-criadas em plataforma apostaram em ataque dos EUA a Cuba horas antes de ação militar, diz empresa",
   "Tecnologia: Celular caiu na água: saiba o que fazer para salvar o aparelho",
-  "Mundo: Dois caças F-16 colidem em aeroporto nos EUA e pegam fogo",
+  "Mundo: Kim Jong Un critica ataque dos EUA contra Cuba, mas diz ter 'bons sentimentos' em relação a Trump",
   "Tecnologia: Caso Nvidia: Singapura acusa 5 pessoas e 7 empresas por transferência ilegal de chips",
-  "Mundo: Trump recebeu alerta de Israel sobre possível ataque de drones iranianos a Mar-a-Lago a partir de Cuba, diz agência",
-  "Tecnologia: Trump recua e diz que não assinará lei que restringe chips à China",
-  "Mundo: VÍDEO: Vulcão Kilauea, no Havaí, entra em erupção"
+  "Mundo: EUA flexibilizam restrições a voos sobre Cuba, mas interrupções seguem"
  ],
  "jogos": {
   "proximo": {

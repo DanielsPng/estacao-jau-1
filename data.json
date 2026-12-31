@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-31T03:31:05.741Z",
+ "atualizado": "2026-12-31T12:03:09.212Z",
  "clima": {
-  "temp": 28,
+  "temp": 33,
   "max": 36,
   "min": 25,
   "cond": "sol",
   "texto": "Céu limpo"
  },
  "noticias": [
+  "Tecnologia: Assistente de IA da SpaceX teria sido treinado indevidamente com tecnologia da Anthropic; Musk minimiza o caso",
+  "Mundo: Irã diz que 13 navios atingiram minas nas últimas duas noites perto de Ormuz",
+  "Tecnologia: Réveillon na praia: veja como proteger seu celular durante os shows da virada",
+  "Mundo: Após renunciar, cardeal espanhol acusado de abuso sexual contra mulheres pede desculpas por seus 'atos e palavras'",
   "Tecnologia: Diretor da Meta pede desculpas após chamar humanos de 'retardados' e dizer que IA vai substituí-los",
-  "Mundo: 'Ninguém quer uma guerra': cubano relata noite de bombardeio dos EUA e diz ter esperança de mudança",
+  "Mundo: 'Em Cuba, quem manda não é um homem só': partido, militares e família Castro sob pressão máxima dos EUA",
   "Tecnologia: Google afirma que hacker acessou códigos de dois modelos de IA",
-  "Mundo: Trump avalia nova rodada de 'grandes ataques' contra o Irã, diz jornal",
+  "Mundo: Irã diz estar 'mais pronto que nunca' para guerra e que novo ataque dos EUA ameaçaria todo o Oriente Médio",
   "Tecnologia: VÍDEO: Veja as notícias mais inusitadas (e reais) de 2026, de estátua do Diabo a alerta de 'misantropia'",
-  "Mundo: De saída da ONU, Guterres diz que Brasil tem 'autoridade moral' em meio a tensões internacionais",
-  "Tecnologia: Zuckerberg, Altman, Musk e outros executivos da IA prestarão depoimento ao Congresso dos EUA",
-  "Mundo: VÍDEO: Avião militar ultrapassa pista de aeroporto e explode no Equador",
-  "Tecnologia: Como o smartwatch descobre quando você dorme e acorda",
-  "Mundo: Guterres agradece colegas em 'último dia de trabalho' como secretário-geral da ONU e deseja sucesso a Catherine Pollard"
+  "Mundo: Ano Novo 2027: veja a virada pelo mundo"
  ],
  "jogos": {
   "proximo": {

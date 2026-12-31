@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-30T22:42:46.311Z",
+ "atualizado": "2026-12-31T03:31:05.741Z",
  "clima": {
-  "temp": 31,
+  "temp": 28,
   "max": 36,
-  "min": 26,
+  "min": 25,
   "cond": "sol",
   "texto": "Céu limpo"
  },
  "noticias": [
   "Tecnologia: Diretor da Meta pede desculpas após chamar humanos de 'retardados' e dizer que IA vai substituí-los",
-  "Mundo: VÍDEO: Avião militar ultrapassa pista de aeroporto e explode no Equador",
+  "Mundo: 'Ninguém quer uma guerra': cubano relata noite de bombardeio dos EUA e diz ter esperança de mudança",
   "Tecnologia: Google afirma que hacker acessou códigos de dois modelos de IA",
-  "Mundo: Guterres agradece colegas em 'último dia de trabalho' como secretário-geral da ONU e deseja sucesso a Catherine Pollard",
+  "Mundo: Trump avalia nova rodada de 'grandes ataques' contra o Irã, diz jornal",
   "Tecnologia: VÍDEO: Veja as notícias mais inusitadas (e reais) de 2026, de estátua do Diabo a alerta de 'misantropia'",
-  "Mundo: Netanyahu se recusa a deixar residência oficial de Israel, e novo premiê se abriga em hotel",
+  "Mundo: De saída da ONU, Guterres diz que Brasil tem 'autoridade moral' em meio a tensões internacionais",
   "Tecnologia: Zuckerberg, Altman, Musk e outros executivos da IA prestarão depoimento ao Congresso dos EUA",
-  "Mundo: Surto de cólera deixa nove mortos e mais de 760 infectados em Moçambique",
+  "Mundo: VÍDEO: Avião militar ultrapassa pista de aeroporto e explode no Equador",
   "Tecnologia: Como o smartwatch descobre quando você dorme e acorda",
-  "Mundo: Família na Inglaterra é condenada por manter 84 cães em condições tão ruins que fizeram policial vomitar"
+  "Mundo: Guterres agradece colegas em 'último dia de trabalho' como secretário-geral da ONU e deseja sucesso a Catherine Pollard"
  ],
  "jogos": {
   "proximo": {

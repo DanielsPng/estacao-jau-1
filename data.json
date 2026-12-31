@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-31T12:03:09.212Z",
+ "atualizado": "2026-12-31T20:06:03.053Z",
  "clima": {
-  "temp": 33,
+  "temp": 35,
   "max": 36,
-  "min": 25,
+  "min": 26,
   "cond": "sol",
-  "texto": "Céu limpo"
+  "texto": "Poucas nuvens"
  },
  "noticias": [
+  "Tecnologia: App e site da Caixa ficam fora do ar a poucas horas do fim das apostas da Mega da Virada",
+  "Mundo: Busca pela imortalidade e um acidente que mudou a história: a curiosa origem dos fogos de artifício",
   "Tecnologia: Assistente de IA da SpaceX teria sido treinado indevidamente com tecnologia da Anthropic; Musk minimiza o caso",
-  "Mundo: Irã diz que 13 navios atingiram minas nas últimas duas noites perto de Ormuz",
+  "Mundo: Israel investiga oficiais do Exército por suposto uso de palestinos como escudos humanos em Gaza",
   "Tecnologia: Réveillon na praia: veja como proteger seu celular durante os shows da virada",
-  "Mundo: Após renunciar, cardeal espanhol acusado de abuso sexual contra mulheres pede desculpas por seus 'atos e palavras'",
+  "Mundo: 'Viagem no tempo': 37 voos vão decolar em 2027 e pousar em 2026; entenda",
   "Tecnologia: Diretor da Meta pede desculpas após chamar humanos de 'retardados' e dizer que IA vai substituí-los",
-  "Mundo: 'Em Cuba, quem manda não é um homem só': partido, militares e família Castro sob pressão máxima dos EUA",
+  "Mundo: EUA x Cuba: VÍDEO mostra veículos militares e soldados posicionados na Praça da Revolução em Havana",
   "Tecnologia: Google afirma que hacker acessou códigos de dois modelos de IA",
-  "Mundo: Irã diz estar 'mais pronto que nunca' para guerra e que novo ataque dos EUA ameaçaria todo o Oriente Médio",
-  "Tecnologia: VÍDEO: Veja as notícias mais inusitadas (e reais) de 2026, de estátua do Diabo a alerta de 'misantropia'",
-  "Mundo: Ano Novo 2027: veja a virada pelo mundo"
+  "Mundo: EUA não têm indícios de que Cuba esteja desenvolvendo mísseis citados por Trump, diz agência"
  ],
  "jogos": {
   "proximo": {

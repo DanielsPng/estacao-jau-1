@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-31T20:06:03.053Z",
+ "atualizado": "2027-01-01T01:32:56.574Z",
  "clima": {
-  "temp": 35,
+  "temp": 28,
   "max": 36,
   "min": 26,
   "cond": "sol",
-  "texto": "Poucas nuvens"
+  "texto": "Céu limpo"
  },
  "noticias": [
   "Tecnologia: App e site da Caixa ficam fora do ar a poucas horas do fim das apostas da Mega da Virada",
-  "Mundo: Busca pela imortalidade e um acidente que mudou a história: a curiosa origem dos fogos de artifício",
+  "Mundo: Ano Novo 2027: veja a virada pelo mundo",
   "Tecnologia: Assistente de IA da SpaceX teria sido treinado indevidamente com tecnologia da Anthropic; Musk minimiza o caso",
-  "Mundo: Israel investiga oficiais do Exército por suposto uso de palestinos como escudos humanos em Gaza",
+  "Mundo: Paquistão diz que 45 militantes e 23 soldados foram mortos em dois confrontos",
   "Tecnologia: Réveillon na praia: veja como proteger seu celular durante os shows da virada",
-  "Mundo: 'Viagem no tempo': 37 voos vão decolar em 2027 e pousar em 2026; entenda",
+  "Mundo: Trump diz ter sido informado de que drones de Cuba poderiam ter como alvo sua propriedade, afirma TV",
   "Tecnologia: Diretor da Meta pede desculpas após chamar humanos de 'retardados' e dizer que IA vai substituí-los",
-  "Mundo: EUA x Cuba: VÍDEO mostra veículos militares e soldados posicionados na Praça da Revolução em Havana",
+  "Mundo: Busca pela imortalidade e um acidente que mudou a história: a curiosa origem dos fogos de artifício",
   "Tecnologia: Google afirma que hacker acessou códigos de dois modelos de IA",
-  "Mundo: EUA não têm indícios de que Cuba esteja desenvolvendo mísseis citados por Trump, diz agência"
+  "Mundo: Israel investiga oficiais do Exército por suposto uso de palestinos como escudos humanos em Gaza"
  ],
  "jogos": {
   "proximo": {

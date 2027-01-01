@@ -1,7 +1,7 @@
 {
- "atualizado": "2027-01-01T09:31:52.672Z",
+ "atualizado": "2027-01-01T18:00:25.960Z",
  "clima": {
-  "temp": 25,
+  "temp": 35,
   "max": 35,
   "min": 24,
   "cond": "sol",
@@ -9,15 +9,15 @@
  },
  "noticias": [
   "Tecnologia: App e site da Caixa ficam fora do ar a poucas horas do fim das apostas da Mega da Virada",
-  "Mundo: Ano Novo 2027: veja a virada no Brasil e no mundo",
+  "Mundo: Jogador brasileiro Arthur Sales, do Mamelodi Sundowns, morre após choque de cabeça em treino",
   "Tecnologia: Assistente de IA da SpaceX teria sido treinado indevidamente com tecnologia da Anthropic; Musk minimiza o caso",
-  "Mundo: China anuncia que tomará medidas contra EUA após proibição de carros chineses até 2042",
+  "Mundo: Raúl Castro afirma que Cuba vencerá 'todos os obstáculos' em sua primeira mensagem após ataque dos EUA",
   "Tecnologia: Réveillon na praia: veja como proteger seu celular durante os shows da virada",
-  "Mundo: Trump nomeia Lee Zeldin como embaixador interino dos EUA na ONU",
+  "Mundo: Ano de eleições decisivas pode ter profundo impacto na União Europeia",
   "Tecnologia: Diretor da Meta pede desculpas após chamar humanos de 'retardados' e dizer que IA vai substituí-los",
-  "Mundo: Avalanche deixa dezenas de mortos na Caxemira indiana",
+  "Mundo: Por que Trump assinou lei que proíbe venda de carros chineses nos EUA até 2042",
   "Tecnologia: Google afirma que hacker acessou códigos de dois modelos de IA",
-  "Mundo: Explosão é ouvida em cidade no sul do Irã; origem é desconhecida"
+  "Mundo: Equipes de resgate buscam sobreviventes após avalanche soterrar vilarejo na Caxemira indiana"
  ],
  "jogos": {
   "proximo": {

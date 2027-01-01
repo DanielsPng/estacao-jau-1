@@ -1,23 +1,23 @@
 {
- "atualizado": "2027-01-01T18:00:25.960Z",
+ "atualizado": "2027-01-01T23:59:02.197Z",
  "clima": {
-  "temp": 35,
+  "temp": 26,
   "max": 35,
   "min": 24,
-  "cond": "sol",
-  "texto": "Poucas nuvens"
+  "cond": "nuvens",
+  "texto": "Nublado"
  },
  "noticias": [
   "Tecnologia: App e site da Caixa ficam fora do ar a poucas horas do fim das apostas da Mega da Virada",
-  "Mundo: Jogador brasileiro Arthur Sales, do Mamelodi Sundowns, morre após choque de cabeça em treino",
+  "Mundo: Israel diz que ataques miraram comando militar do Irã e bases de lançamento de mísseis",
   "Tecnologia: Assistente de IA da SpaceX teria sido treinado indevidamente com tecnologia da Anthropic; Musk minimiza o caso",
-  "Mundo: Raúl Castro afirma que Cuba vencerá 'todos os obstáculos' em sua primeira mensagem após ataque dos EUA",
+  "Mundo: Trump confirma ataque dos EUA ao Irã: 'Ofensiva como poucas vezes se viu na era militar moderna'",
   "Tecnologia: Réveillon na praia: veja como proteger seu celular durante os shows da virada",
-  "Mundo: Ano de eleições decisivas pode ter profundo impacto na União Europeia",
+  "Mundo: Exército israelense diz que detectou mísseis do Irã disparados contra o país",
   "Tecnologia: Diretor da Meta pede desculpas após chamar humanos de 'retardados' e dizer que IA vai substituí-los",
-  "Mundo: Por que Trump assinou lei que proíbe venda de carros chineses nos EUA até 2042",
+  "Mundo: Governador reduz pena de prisão perpétua de Brendan Dassey, da série 'Making a Murderer'",
   "Tecnologia: Google afirma que hacker acessou códigos de dois modelos de IA",
-  "Mundo: Equipes de resgate buscam sobreviventes após avalanche soterrar vilarejo na Caxemira indiana"
+  "Mundo: EUA e Israel retomam ataques de larga escala contra o Irã"
  ],
  "jogos": {
   "proximo": {

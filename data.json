@@ -1,23 +1,23 @@
 {
- "atualizado": "2027-01-02T13:21:48.310Z",
+ "atualizado": "2027-01-02T19:02:12.735Z",
  "clima": {
   "temp": 28,
   "max": 31,
   "min": 22,
-  "cond": "nuvens",
-  "texto": "Nublado"
+  "cond": "chuva",
+  "texto": "Tempestade"
  },
  "noticias": [
   "Tecnologia: App e site da Caixa ficam fora do ar a poucas horas do fim das apostas da Mega da Virada",
-  "Mundo: Ataques dos EUA e Israel ao Irã provocam reações pelo mundo; países pedem fim da escalada",
+  "Mundo: Ataques contra Irã reacendem em Cuba temor de um novo bombardeio dos EUA",
   "Tecnologia: Assistente de IA da SpaceX teria sido treinado indevidamente com tecnologia da Anthropic; Musk minimiza o caso",
-  "Mundo: EUA documentaram 19 tentativas de assassinato do Irã contra Trump e autoridades americanas; VEJA",
+  "Mundo: O que é a 'Mãe de Todas as Bombas' e qual o poder da arma dos EUA usada em ataques ao Irã",
   "Tecnologia: Réveillon na praia: veja como proteger seu celular durante os shows da virada",
-  "Mundo: Três instalações nucleares do Irã foram alvo de ataques dos EUA e de Israel",
+  "Mundo: Trump e premiê de Israel dizem que líder supremo do Irã está morto; Teerã não confirma",
   "Tecnologia: Diretor da Meta pede desculpas após chamar humanos de 'retardados' e dizer que IA vai substituí-los",
-  "Mundo: FOTOS: palestinos observam o local onde destroços de um míssil iraniano caíram perto de Jenin",
+  "Mundo: Quem é Mojtaba Khamenei, líder supremo do Irã que Trump diz ter sido morto em ataque",
   "Tecnologia: Google afirma que hacker acessou códigos de dois modelos de IA",
-  "Mundo: Ataques ao Irã: FOTOS e VÍDEOS mostram bombardeios e retaliação do país"
+  "Mundo: É #FAKE que vídeo de ataque a torre mostre míssil em Tel Aviv; imagens foram registradas em 2026, em Dubai"
  ],
  "jogos": {
   "proximo": {

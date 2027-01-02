@@ -1,23 +1,23 @@
 {
- "atualizado": "2027-01-01T23:59:02.197Z",
+ "atualizado": "2027-01-02T05:53:01.211Z",
  "clima": {
-  "temp": 26,
-  "max": 35,
-  "min": 24,
+  "temp": 24,
+  "max": 34,
+  "min": 23,
   "cond": "nuvens",
   "texto": "Nublado"
  },
  "noticias": [
   "Tecnologia: App e site da Caixa ficam fora do ar a poucas horas do fim das apostas da Mega da Virada",
-  "Mundo: Israel diz que ataques miraram comando militar do Irã e bases de lançamento de mísseis",
+  "Mundo: Aeroporto de Dubai, um dos mais movimentados do mundo, cancela voos após ataques dos EUA e Israel ao Irã",
   "Tecnologia: Assistente de IA da SpaceX teria sido treinado indevidamente com tecnologia da Anthropic; Musk minimiza o caso",
-  "Mundo: Trump confirma ataque dos EUA ao Irã: 'Ofensiva como poucas vezes se viu na era militar moderna'",
+  "Mundo: Irã pede reunião de emergência do Conselho de Segurança da ONU após ataque dos EUA e Israel",
   "Tecnologia: Réveillon na praia: veja como proteger seu celular durante os shows da virada",
-  "Mundo: Exército israelense diz que detectou mísseis do Irã disparados contra o país",
+  "Mundo: Avião pousa de nariz nos EUA após falha no trem de pouso; 5 pessoas ficaram feridas",
   "Tecnologia: Diretor da Meta pede desculpas após chamar humanos de 'retardados' e dizer que IA vai substituí-los",
-  "Mundo: Governador reduz pena de prisão perpétua de Brendan Dassey, da série 'Making a Murderer'",
+  "Mundo: EUA usam 'mãe de todas as bombas' contra o Irã: saiba detalhes sobre a arma",
   "Tecnologia: Google afirma que hacker acessou códigos de dois modelos de IA",
-  "Mundo: EUA e Israel retomam ataques de larga escala contra o Irã"
+  "Mundo: Ex-negociador nuclear do Irã foi morto por bombardeio de Israel e EUA, diz mídia estatal iraniana"
  ],
  "jogos": {
   "proximo": {
